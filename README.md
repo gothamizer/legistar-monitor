@@ -22,15 +22,12 @@ Automated monitoring system for NYC City Council hearings via the Legistar API.
    pip install -r requirements.txt
    ```
 
-3. **Configuration** (optional)
-   Create `config.json` to override defaults:
-   ```json
-   {
-     "hearing_monitor_settings": {
-       "lookback_days": 365
-     }
-   }
+3. **API token**
+   The NYC Legistar API needs a token. Set it in the environment:
+   ```bash
+   export LEGISTAR_API_TOKEN=...
    ```
+   In GitHub Actions it comes from the `LEGISTAR_API_TOKEN` repository secret.
 
 ## Usage
 
@@ -63,8 +60,10 @@ The system is designed to run via GitHub Actions on a schedule. The workflow:
 
 ## Data Storage
 
-- `data/seen_events.json` - Persistent storage of hearing data and states
+- `data/seen_events.json` - Hearing history and states. Kept on the `gh-pages` branch, not `main`; each run restores it from there and deploys it back.
 - `data/processed_events_for_web.json` - Web-ready data generated for display
+
+See `MAINTENANCE.md` for how failures are handled.
 
 ## License
 

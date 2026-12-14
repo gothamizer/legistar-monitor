@@ -3,8 +3,7 @@ import os
 import json
 import logging
 from datetime import datetime, timedelta
-import difflib # Added for comment similarity
-from legistar_api import LegistarAPI
+from legistar_api import LegistarAPI, LegistarError
 
 # Configure logging
 logging.basicConfig(
@@ -13,46 +12,12 @@ logging.basicConfig(
 )
 logger = logging.getLogger('hearing_checker')
 
-# Constants & Configuration Defaults
 DATA_DIR = "data"
 HISTORY_FILE = os.path.join(DATA_DIR, "seen_events.json")
-OUTPUT_EVENTS_FILE = os.path.join(DATA_DIR, "processed_events_for_web.json") # New output file for generate_web_page.py
-CONFIG_FILE = "config.json" # Expects config.json in the root directory
-
-# Default values, can be overridden by config.json
-DEFAULT_LOOKBACK_DAYS = 365
-
-# Global config dictionary
-APP_CONFIG = {}
-
-def load_app_config():
-    global APP_CONFIG
-    config_defaults = {
-        "lookback_days": DEFAULT_LOOKBACK_DAYS,
-        # "deferred_match_grace_period_days": DEFAULT_DEFERRED_MATCH_GRACE_PERIOD_DAYS, # Removed
-        # "deferred_match_comment_similarity_threshold": DEFAULT_DEFERRED_MATCH_COMMENT_SIMILARITY_THRESHOLD, # No longer used
-        # Add other future configurations here
-    }
-    
-    try:
-        if os.path.exists(CONFIG_FILE):
-            with open(CONFIG_FILE, 'r') as f:
-                user_config = json.load(f)
-                # Merge user_config with defaults, user_config takes precedence
-                APP_CONFIG = {**config_defaults, **user_config.get('hearing_monitor_settings', {})}
-                logger.info(f"Loaded hearing monitor settings from {CONFIG_FILE}")
-        else:
-            APP_CONFIG = config_defaults
-            logger.info(f"No user config found at {CONFIG_FILE}, using default hearing monitor settings.")
-    except Exception as e:
-        logger.error(f"Error loading hearing monitor settings from {CONFIG_FILE}: {e}. Using defaults.")
-        APP_CONFIG = config_defaults
-
-    # Ensure essential keys are present
-    for key, default_value in config_defaults.items():
-        APP_CONFIG.setdefault(key, default_value)
-    
-    logger.info(f"Application config: {APP_CONFIG}")
+OUTPUT_EVENTS_FILE = os.path.join(DATA_DIR, "processed_events_for_web.json")
+LOOKBACK_DAYS = 365
+# Events this recent with no topic get their topic looked up again each run.
+TOPIC_RETRY_DAYS = 30
 
 def load_seen_events():
     """Load previously seen events from history file."""
@@ -60,74 +25,51 @@ def load_seen_events():
         logger.info(f"No history file found at {HISTORY_FILE}, starting fresh.")
         return {}
     
-    try:
-        with open(HISTORY_FILE, 'r') as f:
-            data = json.load(f)
-        logger.info(f"Loaded {len(data)} events from history.")
-        return data
-    except Exception as e:
-        logger.error(f"Error loading history file {HISTORY_FILE}: {e}. Starting fresh.")
-        return {}
+    # No fallback if the file is unreadable: an empty history would be deployed over the real one.
+    with open(HISTORY_FILE, 'r') as f:
+        data = json.load(f)
+    logger.info(f"Loaded {len(data)} events from history.")
+    return data
 
 def save_seen_events(seen_events):
     """Save seen events to history file"""
     os.makedirs(DATA_DIR, exist_ok=True)
     
-    try:
-        with open(HISTORY_FILE, 'w') as f:
-            json.dump(seen_events, f, indent=2)
-        logger.info(f"Saved {len(seen_events)} events to history file")
-    except Exception as e:
-        logger.error(f"Error saving history file: {e}")
+    with open(HISTORY_FILE, 'w') as f:
+        json.dump(seen_events, f, indent=2)
+    logger.info(f"Saved {len(seen_events)} events to history file")
 
 def extract_topic_from_items(event_items):
-    """Extracts a meeting topic from event items."""
+    """The meeting topic: the first agenda item's matter name, else its title. None if neither."""
     if not event_items:
         return None
+    first = min(event_items, key=lambda x: x.get("EventItemAgendaSequence") if x.get("EventItemAgendaSequence") is not None else float('inf'))
+    name = (first.get("EventItemMatterName") or "").strip()
+    if name:
+        return name
+    lines = [line.strip() for line in (first.get("EventItemTitle") or "").splitlines() if line.strip()]
+    return " ".join(lines[:3]) or None
 
-    # Sort items by agenda sequence (lowest first), None/null sequences last
-    sorted_items = sorted(event_items, key=lambda x: x.get("EventItemAgendaSequence") if x.get("EventItemAgendaSequence") is not None else float('inf'))
-
-    if not sorted_items: # Should not happen if original list was not empty, but as a safeguard
+def fetch_topic(api, event_id):
+    """Topic for one event, or None when it has no agenda items yet or the lookup fails."""
+    try:
+        return extract_topic_from_items(api.get_event_items(int(event_id)))
+    except LegistarError as e:
+        logger.warning(f"Could not fetch agenda items for EventId {event_id}: {e}")
         return None
 
-    primary_item = sorted_items[0]
-    
-    topic = primary_item.get("EventItemMatterName")
-    if topic and topic.strip():
-        return topic.strip()
-    
-    # Fallback to EventItemTitle if EventItemMatterName is not available or empty
-    topic = primary_item.get("EventItemTitle")
-    if topic and topic.strip():
-        # Clean up common boilerplate or excessive newlines if needed from title
-        topic_lines = [line.strip() for line in topic.strip().splitlines() if line.strip()]
-        # Heuristic: if the first line looks like a header (e.g. all caps) and there are other lines,
-        # prefer the first line. Otherwise, join a few lines. This is a simple heuristic.
-        if topic_lines:
-            if len(topic_lines) > 1 and topic_lines[0].isupper() and any(c.islower() for c in topic_lines[0]): # Mix of upper/lower suggests not a pure title
-                 return topic_lines[0] # Take first line if it's descriptive
-            return " ".join(topic_lines[:3]) # Join first few lines, or just the first if only one
-        return None # Should not happen if topic.strip() was true
-
-    return "Meeting details to be determined" # Final fallback
-
 def fetch_events_from_api(api):
-    """Fetch events from the Legistar API based on configured lookback."""
-    today = datetime.now()
-    start_date = (today - timedelta(days=APP_CONFIG['lookback_days']))
-    
+    """All events from LOOKBACK_DAYS ago onward, or None if the API could not be read."""
+    start_date = datetime.now() - timedelta(days=LOOKBACK_DAYS)
     logger.info(f"Fetching events from {start_date.date()} to indefinite future.")
-    
-    api_events = api.get_events(
-        top=1000, # Page size for API calls, LegistarAPI handles full pagination
-        date_range=(start_date, None) # None as end_date for open-ended future
-    )
-    
+    try:
+        api_events = api.get_events_since(start_date)
+    except LegistarError as e:
+        logger.error(f"Legistar fetch failed: {e}")
+        return None
     if not api_events:
-        logger.warning("No events found from API for the given date range.")
-        return []
-    
+        logger.error("Legistar returned no events.")
+        return None
     logger.info(f"Fetched {len(api_events)} raw events from API.")
     return api_events
 
@@ -202,16 +144,11 @@ def check_significant_event_data_change(current_api_event, stored_event_data_fro
             return True
     return False
 
-def string_similarity(s1, s2):
-    """Calculates similarity ratio between two strings."""
-    s1 = s1 or ""
-    s2 = s2 or ""
-    return difflib.SequenceMatcher(None, s1, s2).ratio()
-
 def process_event_changes(api_events, seen_events_db, api):
     logger.info("Starting processing of event changes...")
     current_run_iso_time = datetime.now().isoformat()
-    
+    topic_retry_cutoff_dt = datetime.now() - timedelta(days=TOPIC_RETRY_DAYS)
+
     processed_event_ids_this_run = set()
     # These lists are for the "since_last_run" updates.
     newly_added_event_ids_this_run = [] 
@@ -235,15 +172,9 @@ def process_event_changes(api_events, seen_events_db, api):
             newly_added_event_ids_this_run.append(event_id)
             logger.info(f"New event added: ID {event_id} - {current_event_obj.get('EventBodyName')}")
 
-            # Fetch and store SyntheticMeetingTopic for this NEW event
-            try:
-                event_items = api.get_event_items(int(event_id)) # EventId for API is int
-                topic = extract_topic_from_items(event_items)
-                seen_events_db[event_id]["event_data"]["SyntheticMeetingTopic"] = topic
-                logger.info(f"Fetched topic for new event {event_id}: '{topic}'")
-            except Exception as e:
-                logger.error(f"Error fetching or processing event items for new EventId {event_id}: {e}")
-                seen_events_db[event_id]["event_data"]["SyntheticMeetingTopic"] = "Error retrieving topic"
+            topic = fetch_topic(api, event_id)
+            seen_events_db[event_id]["event_data"]["SyntheticMeetingTopic"] = topic
+            logger.info(f"Topic for new event {event_id}: '{topic}'")
 
             # If a new event is ALREADY deferred when first seen (unlikely, but handle)
             if is_deferred_api:
@@ -287,7 +218,9 @@ def process_event_changes(api_events, seen_events_db, api):
                     # The 'Updates' list will still show its 'deferred' alert based on its original deferral timestamp.
                     stored_entry["processing_tags"].append('deferral_reverted_to_active')
 
-                stored_entry["event_data"] = current_event_obj 
+                # The API record has no topic field; carry ours over or it is lost on every change.
+                current_event_obj["SyntheticMeetingTopic"] = stored_entry["event_data"].get("SyntheticMeetingTopic")
+                stored_entry["event_data"] = current_event_obj
                 stored_entry["last_significant_change_timestamp"] = current_run_iso_time
                 if not status_changed_to_deferred_this_run : # Avoid double-tagging if already tagged as deferred
                      stored_entry["processing_tags"].append('data_changed')
@@ -303,6 +236,12 @@ def process_event_changes(api_events, seen_events_db, api):
                 stored_entry["last_significant_change_timestamp"] = current_run_iso_time
                 stored_entry["processing_tags"].append('became_deferred')
                 newly_deferred_event_ids_this_run.append(event_id)
+
+            # A recent or upcoming hearing with no topic (posted before its agenda was) gets another lookup.
+            if not stored_entry["event_data"].get("SyntheticMeetingTopic"):
+                event_dt = get_event_datetime(stored_entry["event_data"])
+                if event_dt and event_dt >= topic_retry_cutoff_dt:
+                    stored_entry["event_data"]["SyntheticMeetingTopic"] = fetch_topic(api, event_id)
 
             # Mark as processed for this run
             stored_entry["last_processed_timestamp"] = current_run_iso_time
@@ -799,40 +738,45 @@ def generate_output_for_webpage(seen_events_db, newly_added_ids_this_run, newly_
     }
 
 
+def set_days_stale(days):
+    """Tell the workflow how long it has been since Legistar was last read."""
+    if 'GITHUB_OUTPUT' in os.environ:
+        with open(os.environ['GITHUB_OUTPUT'], 'a') as h:
+            print(f'days_stale={days}', file=h)
+
+
 def main():
-    """Main function to check for new hearings and process changes."""
+    """Fetch the calendar, update the history, and write the data for the web page."""
     logger.info("Starting hearing check run...")
-    load_app_config() # Load configuration first
-    
-    api = LegistarAPI(config_file=CONFIG_FILE) # API client uses its own config for client/token
-    
+    os.makedirs(DATA_DIR, exist_ok=True)
+    api = LegistarAPI()
     seen_events = load_seen_events()
-    logger.info(f"Loaded {len(seen_events)} previously seen events.")
-    
+
     fetched_api_events = fetch_events_from_api(api)
-    
-    if not fetched_api_events:
-        logger.warning("No events fetched from API. Skipping further processing.")
-        # Still save current seen_events state if it was loaded, to update timestamps if any logic ran before this check
-        save_seen_events(seen_events) 
-        # Potentially write an empty structure or a message for the webpage
-        processed_data_for_web = {
-            "updates_since_last_run": [], "updates_last_7_days": [], "updates_last_30_days": [],
-            "upcoming_hearings": [], "cancellation_notices": [],
-            "generation_timestamp": datetime.now().isoformat(), "error": "No events fetched from API."
-        }
+
+    if fetched_api_events is None:
+        # Legistar could not be read. Leave the history untouched and publish the last
+        # known schedule, marked stale, rather than an empty page.
+        if seen_events:
+            last_ok = max(e["last_seen_timestamp"] for e in seen_events.values())
+            processed_data_for_web = generate_output_for_webpage(seen_events, [], [], [], [])
+            processed_data_for_web["stale_since"] = last_ok
+            days_stale = (datetime.now() - parse_timestamp(last_ok)).days
+            logger.error(f"Publishing the last known schedule (last successful fetch {last_ok}, {days_stale} days ago).")
+        else:
+            processed_data_for_web = {"generation_timestamp": datetime.now().isoformat(),
+                                      "error": "The hearing calendar could not be loaded."}
+            days_stale = 0
         with open(OUTPUT_EVENTS_FILE, 'w') as f_out:
             json.dump(processed_data_for_web, f_out, indent=2)
-        logger.info(f"Wrote empty/error state to {OUTPUT_EVENTS_FILE}")
+        set_days_stale(days_stale)
         return
 
     updated_seen_events_db, newly_added_ids, newly_deferred_ids, newly_rescheduled_pairs, newly_cancelled_ids = \
         process_event_changes(fetched_api_events, seen_events, api)
 
     save_seen_events(updated_seen_events_db)
-    logger.info(f"Saved {len(updated_seen_events_db)} events to history file.")
 
-    # Prepare data for the webpage
     processed_data_for_web = generate_output_for_webpage(
         updated_seen_events_db,
         newly_added_ids,
@@ -840,21 +784,11 @@ def main():
         newly_rescheduled_pairs,
         newly_cancelled_ids
     )
-    
+
     with open(OUTPUT_EVENTS_FILE, 'w') as f_out:
         json.dump(processed_data_for_web, f_out, indent=2)
     logger.info(f"Successfully wrote processed event data to {OUTPUT_EVENTS_FILE}")
-
-    # Output for GitHub Actions summary (can be refined)
-    total_updates = len(processed_data_for_web['updates_since_last_run'])
-    logger.info(f"Total items for 'Updates since last run': {total_updates}")
-    if 'GITHUB_OUTPUT' in os.environ:
-        with open(os.environ['GITHUB_OUTPUT'], 'a') as h:
-            print(f'total_updates={total_updates}', file=h)
-            print(f'newly_added_count={len(newly_added_ids)}', file=h)
-            print(f'newly_deferred_count={len(newly_deferred_ids)}', file=h)
-            print(f'newly_rescheduled_count={len(newly_rescheduled_pairs)}', file=h)
-            print(f'newly_cancelled_count={len(newly_cancelled_ids)}', file=h)
+    set_days_stale(0)
 
 if __name__ == "__main__":
-    main() 
+    main()

@@ -2,80 +2,64 @@ name: Check for New Hearings
 
 on:
   schedule:
-    # Run every day at 8:00 AM UTC
-    - cron: '0 8 * * *'
-  
-  # Allow manual triggering
+    # Daily at 08:17 UTC. Off the top of the hour on purpose: GitHub delays, and
+    # sometimes drops, scheduled runs queued at :00.
+    - cron: '17 8 * * *'
   workflow_dispatch:
+
+# A manual run and a scheduled run must not read and overwrite the history at the same time.
+concurrency: hearing-monitor
 
 jobs:
   check-hearings:
     runs-on: ubuntu-latest
     permissions:
-      contents: write # Needed for pushing to gh-pages
+      contents: write # pushes to gh-pages
 
     steps:
-      - name: Checkout code from main branch
-        uses: actions/checkout@v7
-        # This checks out the code (python scripts, etc.) from the branch that triggered the workflow
+      - uses: actions/checkout@v7
 
-      - name: Initialize data directory and attempt to restore seen_events.json from gh-pages
+      - name: Restore event history from gh-pages
+        # No fallback on purpose: if the history cannot be read the run fails here,
+        # instead of starting from an empty history and deploying it over the real one.
         run: |
           mkdir -p data
-          # Try to fetch the gh-pages branch. If it doesn't exist, this will fail gracefully.
-          git fetch origin gh-pages:gh-pages || echo "No gh-pages branch found or other fetch error. Will proceed without prior seen_events.json."
-          # Try to checkout seen_events.json from the correct path on gh-pages (data/ not docs/data/)
-          # If the branch or file doesn't exist on gh-pages, create a fresh empty file.
-          git checkout gh-pages -- data/seen_events.json || echo '{}' > data/seen_events.json
-        
-      - name: Set up Python
-        uses: actions/setup-python@v7
+          git fetch --depth=1 origin gh-pages
+          git show FETCH_HEAD:data/seen_events.json > data/seen_events.json
+
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
-          
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install requests tzdata  # tzdata ensures zoneinfo can resolve America/New_York
-      
-      - name: Configure API token
-        run: |
-          # Create config.json with the token from secret
-          echo '{
-            "client": "nyc",
-            "token": "${{ secrets.LEGISTAR_API_TOKEN }}"
-          }' > config.json
-      
+
+      - run: pip install -r requirements.txt
+
       - name: Check for new hearings
-        id: check # check_new_hearings.py reads/writes data/seen_events.json and writes data/processed_events_for_web.json
+        id: check
+        env:
+          LEGISTAR_API_TOKEN: ${{ secrets.LEGISTAR_API_TOKEN }}
         run: python check_new_hearings.py
-      
+
       - name: Generate web page
-        run: python generate_web_page.py --title "NYC Legistar Hearing Monitor" # reads data/processed_events_for_web.json, writes docs/index.html
-      
-      - name: Summarize results
+        run: python generate_web_page.py --title "NYC Legistar Hearing Monitor"
+
+      - name: Stage data files for deployment
         run: |
-          echo "==== HEARING MONITOR RESULTS ===="
-          echo "Total items in 'Updates since last run': ${{ steps.check.outputs.total_updates || 0 }}"
-          echo "Newly Added Events (not reschedules): ${{ steps.check.outputs.newly_added_count || 0 }}"
-          echo "Newly Deferred Events (pending match): ${{ steps.check.outputs.newly_deferred_count || 0 }}"
-          echo "Newly Rescheduled (Deferred matched to New): ${{ steps.check.outputs.newly_rescheduled_count || 0 }}"
-      
-      # The "Commit changes and push" step that committed to main has been removed.
-      
-      - name: Stage data files for gh-pages deployment
-        run: |
-          mkdir -p docs/data # Ensure target directory exists within docs
-          cp data/seen_events.json docs/data/seen_events.json
-          cp data/processed_events_for_web.json docs/data/processed_events_for_web.json
-        
-      - name: Create .nojekyll file
-        run: |
+          mkdir -p docs/data
+          cp data/seen_events.json data/processed_events_for_web.json docs/data/
           touch docs/.nojekyll
-          
+
       - name: Deploy to GitHub Pages
         uses: JamesIves/github-pages-deploy-action@v4
         with:
-          branch: gh-pages # Target branch
-          folder: docs     # Source folder from the runner (will contain index.html, .nojekyll, and docs/data/*)
-          clean: true      # Clean the gh-pages branch before deploying
+          branch: gh-pages
+          folder: docs
+          clean: true
+
+      # A failed fetch still deploys the last known schedule and passes, so a one-day
+      # blip stays quiet. Three days without a successful fetch fails the run, which
+      # is what sends the notification email.
+      - name: Fail if Legistar has been unreachable for 3+ days
+        if: fromJSON(steps.check.outputs.days_stale || '0') >= 3
+        run: |
+          echo "::error::No successful Legistar fetch for ${{ steps.check.outputs.days_stale }} days. The page shows the last known schedule."
+          exit 1

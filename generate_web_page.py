@@ -11,6 +11,8 @@ The data contract is unchanged from the monitor:
   - updates_last_30_days:    [ ... same shape ... ]
   - cancellation_notices:    [ entry, ... ]          (optional)
   - generation_timestamp:    ISO string
+  - stale_since:             ISO string, only when Legistar could not be read this run:
+                             the lists are the last known schedule as of that time
 
 The page renders entirely client-side from a JSON blob embedded in the HTML, so
 filtering, search, and the updates rail are instant with no server round-trips.
@@ -120,7 +122,7 @@ def build_client_data(processed_data):
     cancellations = [_hearing_model(e) for e in processed_data.get("cancellation_notices", [])]
 
     return {
-        "generated": processed_data.get("generation_timestamp") or datetime.now().isoformat(),
+        "generated": processed_data.get("stale_since") or processed_data.get("generation_timestamp") or datetime.now().isoformat(),
         "hearings": hearings,
         "cancellations": cancellations,
         "updates": {
@@ -275,6 +277,10 @@ a:hover { text-decoration: underline; }
 }
 .tool-count b { color: var(--ink); font-weight: 600; }
 
+/* Stale-data notice ----------------------------------------------------- */
+.stale { background: var(--defer-bg); border-bottom: 1px solid var(--rule-2); flex: none; }
+.stale-inner { max-width: 1180px; margin: 0 auto; padding: 8px 28px; font-size: 13px; color: var(--defer); }
+
 /* Workspace: rail + schedule, each scrolls on its own ------------------- */
 .workspace {
   flex: 1; min-height: 0;
@@ -412,7 +418,7 @@ a:hover { text-decoration: underline; }
     padding: 0 0 12px; margin-bottom: 8px;
   }
   .rail-top, .dayhead { position: static; }
-  .masthead-inner, .toolbar-inner { padding-left: 18px; padding-right: 18px; }
+  .masthead-inner, .toolbar-inner, .stale-inner { padding-left: 18px; padding-right: 18px; }
 }
 @media (max-width: 600px) {
   /* Stack masthead so the timestamp sits under the title instead of colliding. */
@@ -550,6 +556,10 @@ function hearingRow(ev) {
   if (cal) cal.addEventListener('click', () => downloadICS(ev));
   return r;
 }
+
+// The page can be up to a day old (longer if updates are failing), so drop
+// hearings whose date has passed for the person reading it.
+DATA.hearings = DATA.hearings.filter(h => { const d = parseDate(h.date); return !d || d >= startOfToday(); });
 
 // ---- elements ------------------------------------------------------------
 const els = {
@@ -876,6 +886,11 @@ def generate_html_page_content(processed_data, page_title="NYC Council Hearings"
 
     js = _page_js(default_window)
 
+    stale_banner = ""
+    if processed_data.get("stale_since"):
+        stale_banner = ('<div class="stale"><div class="stale-inner">The Council calendar could not be reached at the '
+                        f'last update. This is the schedule as of {updated_display}; later changes are not shown.</div></div>')
+
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -920,6 +935,7 @@ def generate_html_page_content(processed_data, page_title="NYC Council Hearings"
   </div>
 </div>
 
+{stale_banner}
 <div class="workspace">
   <aside class="rail">
     <div class="rail-top">

@@ -1,19 +1,36 @@
 # legistar-monitor — maintenance notes
 
-## How this repo works
-- `.github/workflows/check_hearings.yml` runs daily at 08:00 UTC (and on manual
-  dispatch). It runs `check_new_hearings.py` then `generate_web_page.py`, and
-  deploys `docs/` to the `gh-pages` branch.
-- `seen_events.json` (event history) lives on `gh-pages` and is restored at the
-  start of each run, so a single bad run must **never wipe it**.
-- `main` is the branch the scheduled job runs from.
+## How it runs
+- `.github/workflows/check_hearings.yml` runs daily (08:17 UTC) and on manual
+  dispatch, from `main`. It runs `check_new_hearings.py`, then
+  `generate_web_page.py`, and deploys `docs/` to the `gh-pages` branch.
+- The event history, `data/seen_events.json`, lives only on `gh-pages`. Each run
+  restores it from there, updates it, and deploys it back. `gh-pages` history is
+  the only backup: to undo a bad run, restore the file from an earlier commit on
+  that branch.
+- The API token is the `LEGISTAR_API_TOKEN` repository secret, passed to the
+  script as an environment variable.
 
-## Resilience expectations (learned from real failures)
-- The upstream Legistar API (`webapi.legistar.com`) is flaky and occasionally
-  times out — this crashed the run on 2026-06-11 and 2026-06-16.
-- `legistar_api.py` uses a `requests.Session` with retries + backoff and an
-  explicit timeout. If the API is still unreachable after retries, `get()`
-  returns `None`; `check_new_hearings.py` treats an empty fetch as "keep prior
-  state + write an error notice", **not** "everything was cancelled".
-- Bottom line: transient upstream network failures should degrade gracefully
-  and exit 0, never fail the workflow.
+## When Legistar can't be read
+- The script leaves the history untouched and publishes the last known schedule
+  with a notice saying how old it is. The run still passes.
+- After 3 days without a successful fetch the run fails (after deploying), which
+  is what triggers GitHub's failure email. If you get that email, read the
+  "Check for new hearings" step log for the HTTP status.
+- If the history can't be restored or parsed, the run fails before doing
+  anything. That is deliberate: starting from an empty history would mark every
+  hearing as new and overwrite the real history.
+
+## Things that have broken before
+- June 2026: the API timed out and crashed the run. `legistar_api.py` now
+  retries with backoff and has a timeout.
+- December 2026: Legistar's edge (Akamai) began returning 403 "Access Denied" to
+  default tool user agents (`python-requests`, `curl`) and to user agents
+  containing a URL. The client now sends the plain name `legistar-monitor`. A
+  403 with an HTML "Access Denied" body is this edge block; a 403 with an empty
+  body is the API rejecting the token.
+- A hearing's topic comes from a separate agenda-items lookup, not the event
+  record. It used to be dropped whenever an event's date, time, location or
+  status changed, which also stopped deferred hearings from being matched to
+  their rescheduled dates. It is now carried over, and looked up again for
+  recent hearings that have none.
