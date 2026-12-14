@@ -29,6 +29,11 @@
   containing a URL. The client now sends the plain name `legistar-monitor`. A
   403 with an HTML "Access Denied" body is this edge block; a 403 with an empty
   body is the API rejecting the token.
+- December 2026: the Council's API page announced that every API key requested
+  before December 14, 2026 must be re-registered. An old key gets a 403 with an
+  empty body, the same as no key. A new key comes by email from the form at
+  https://council.nyc.gov/legislation/api/ and goes in the `LEGISTAR_API_TOKEN`
+  repository secret (Settings > Secrets and variables > Actions).
 - A hearing's topic comes from a separate agenda-items lookup, not the event
   record. It used to be dropped whenever an event's date, time, location or
   status changed, which also stopped deferred hearings from being matched to
