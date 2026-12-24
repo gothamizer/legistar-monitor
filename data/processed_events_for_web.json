@@ -1,5 +1,5 @@
 {
-  "generation_timestamp": "2026-12-23T15:46:41.415863",
+  "generation_timestamp": "2026-12-24T15:42:35.166334",
   "upcoming_hearings": [
     {
       "event_data": {
@@ -29,8 +29,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -68,8 +68,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -107,8 +107,8 @@
         "SyntheticMeetingTopic": "Oversight - Application Process for DSS Benefits."
       },
       "first_seen_timestamp": "2026-11-20T16:28:15.233601",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-11-20T16:28:15.233601",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -146,8 +146,8 @@
         "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
       },
       "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -187,8 +187,8 @@
         "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
       },
       "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -202,13 +202,13 @@
     },
     {
       "event_data": {
-        "EventId": 22927,
-        "EventGuid": "AF554DE1-612D-4469-BD7D-63DCE895AA0E",
-        "EventLastModifiedUtc": "2026-12-03T16:02:54.463",
-        "EventRowVersion": "AAAAAOhfD/c=",
+        "EventId": 22963,
+        "EventGuid": "A7CDC56A-C03F-451F-BF9B-B1FB38D46026",
+        "EventLastModifiedUtc": "2026-12-23T19:39:23.167",
+        "EventRowVersion": "AAAAAOhlQSY=",
         "EventBodyId": 34,
         "EventBodyName": "Subcommittee on Zoning and Franchises",
-        "EventDate": "2027-01-12T00:00:00",
+        "EventDate": "2027-01-13T00:00:00",
         "EventTime": "11:00 AM",
         "EventVideoStatus": "Public",
         "EventAgendaStatusId": 2,
@@ -216,28 +216,169 @@
         "EventMinutesStatusId": 1,
         "EventMinutesStatusName": "Draft",
         "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
-        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22927_A_Subcommittee_on_Zoning_and_Franchises_27-01-12_Committee_Agenda.pdf",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22963_A_Subcommittee_on_Zoning_and_Franchises_27-01-13_Committee_Agenda.pdf",
         "EventMinutesFile": null,
-        "EventAgendaLastPublishedUTC": "2026-12-03T16:02:54.377",
+        "EventAgendaLastPublishedUTC": "2026-12-23T19:39:23.06",
         "EventMinutesLastPublishedUTC": null,
         "EventComment": null,
         "EventVideoPath": null,
         "EventMedia": null,
-        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22927&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22963&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
         "EventItems": [],
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
-      "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-      "last_significant_change_timestamp": "2026-12-04T16:29:49.168819",
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": {
+        "original_event_id": "22927",
+        "original_date": "2027-01-12T00:00:00",
+        "original_time": "11:00 AM",
+        "original_status_when_deferred": "Deferred",
+        "match_timestamp": "2026-12-24T15:42:33.243078"
+      },
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added",
+        "newly_added_as_reschedule_target"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag",
+        "rescheduled_hearing_tag"
+      ]
+    },
+    {
+      "event_data": {
+        "EventId": 22971,
+        "EventGuid": "65FFD7C2-CD70-4B9C-9AF5-AA011A33B9EB",
+        "EventLastModifiedUtc": "2026-12-24T02:47:02.543",
+        "EventRowVersion": "AAAAAOhlRUo=",
+        "EventBodyId": 5212,
+        "EventBodyName": "Committee on Public Housing",
+        "EventDate": "2027-01-14T00:00:00",
+        "EventTime": "1:00 PM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22971_A_Committee_on_Public_Housing_27-01-14_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-24T02:47:02.433",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": "Jointly with the Committee on Immigration.",
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22971&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
+      },
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
       "rescheduled_event_details_if_deferred": null,
-      "processing_tags": [],
+      "processing_tags": [
+        "newly_added"
+      ],
       "last_alert_type": "new",
-      "last_alert_timestamp": "2026-12-04T16:29:49.168819",
-      "user_facing_tags": []
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
+    },
+    {
+      "event_data": {
+        "EventId": 22972,
+        "EventGuid": "4F82B13A-D856-4D2F-A244-9C40B4F07959",
+        "EventLastModifiedUtc": "2026-12-24T02:48:05.473",
+        "EventRowVersion": "AAAAAOhlRZ4=",
+        "EventBodyId": 5119,
+        "EventBodyName": "Committee on Immigration",
+        "EventDate": "2027-01-14T00:00:00",
+        "EventTime": "1:00 PM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22972_A_Committee_on_Immigration_27-01-14_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-24T02:48:05.39",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": "Jointly with the Committee on Public Housing",
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22972&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
+      },
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": null,
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
+    },
+    {
+      "event_data": {
+        "EventId": 22960,
+        "EventGuid": "EC0895FB-D62B-4DAA-9A1F-4F945EEB6C70",
+        "EventLastModifiedUtc": "2026-12-23T18:11:11.41",
+        "EventRowVersion": "AAAAAOhlPOg=",
+        "EventBodyId": 14,
+        "EventBodyName": "Committee on Health",
+        "EventDate": "2027-01-19T00:00:00",
+        "EventTime": "10:00 AM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22960_A_Committee_on_Health_27-01-19_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-23T18:11:11.287",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": null,
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22960&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "Oversight - Leveraging Data to Improve Public Health Outcomes in New York City."
+      },
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": null,
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
     },
     {
       "event_data": {
@@ -267,8 +408,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-21T17:53:54.575138",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-21T17:53:54.575138",
       "current_status": "active",
       "original_event_details_if_rescheduled": {
@@ -283,7 +424,6 @@
       "last_alert_type": "new",
       "last_alert_timestamp": "2026-12-21T17:53:54.575138",
       "user_facing_tags": [
-        "new_hearing_tag",
         "rescheduled_hearing_tag"
       ]
     },
@@ -315,8 +455,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-11-26T17:56:40.210039",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-11-26T17:56:40.210039",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -354,8 +494,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-11-26T17:56:40.210039",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-11-26T17:56:40.210039",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -393,8 +533,8 @@
         "SyntheticMeetingTopic": "Oversight - The Status of Microgrants for Survivors of Domestic and Gender Based Violence and Culturally Specific Gender Based Violence Initiatives."
       },
       "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-19T14:07:39.841493",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -432,8 +572,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -471,8 +611,8 @@
         "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
       },
       "first_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
       "current_status": "active",
       "original_event_details_if_rescheduled": {
@@ -483,15 +623,55 @@
         "match_timestamp": "2026-12-23T15:46:41.234790"
       },
       "rescheduled_event_details_if_deferred": null,
-      "processing_tags": [
-        "newly_added",
-        "newly_added_as_reschedule_target"
-      ],
+      "processing_tags": [],
       "last_alert_type": "new",
       "last_alert_timestamp": "2026-12-23T15:46:41.234790",
       "user_facing_tags": [
         "new_hearing_tag",
         "rescheduled_hearing_tag"
+      ]
+    },
+    {
+      "event_data": {
+        "EventId": 22964,
+        "EventGuid": "83BC79A0-4048-48C4-AFF9-612866B7576A",
+        "EventLastModifiedUtc": "2026-12-23T19:40:42.837",
+        "EventRowVersion": "AAAAAOhlQWM=",
+        "EventBodyId": 34,
+        "EventBodyName": "Subcommittee on Zoning and Franchises",
+        "EventDate": "2027-01-27T00:00:00",
+        "EventTime": "11:00 AM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22964_A_Subcommittee_on_Zoning_and_Franchises_27-01-27_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-23T19:40:42.713",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": null,
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22964&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "See Land Use Calendar"
+      },
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": null,
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag"
       ]
     },
     {
@@ -522,8 +702,8 @@
         "SyntheticMeetingTopic": "Oversight - Macaulay Honors College at 25."
       },
       "first_seen_timestamp": "2026-12-16T18:55:54.362446",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-16T18:55:54.362446",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -561,8 +741,8 @@
         "SyntheticMeetingTopic": "Oversight \u2013 Project Open Arms."
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -600,8 +780,8 @@
         "SyntheticMeetingTopic": "Oversight \u2013 Project Open Arms."
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -639,8 +819,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": {
@@ -686,8 +866,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": {
@@ -733,8 +913,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -743,6 +923,49 @@
       "last_alert_type": "new",
       "last_alert_timestamp": "2026-12-14T22:28:30.034288",
       "user_facing_tags": []
+    },
+    {
+      "event_data": {
+        "EventId": 22962,
+        "EventGuid": "26F9CDEF-07E8-49B0-B11A-A6FFA66EE668",
+        "EventLastModifiedUtc": "2026-12-23T18:27:52.95",
+        "EventRowVersion": "AAAAAOhlPb8=",
+        "EventBodyId": 5316,
+        "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
+        "EventDate": "2027-02-03T00:00:00",
+        "EventTime": "1:00 PM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22962_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-03_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-23T18:27:52.883",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": null,
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22962&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
+      },
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": null,
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
     },
     {
       "event_data": {
@@ -772,8 +995,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -785,42 +1008,89 @@
     },
     {
       "event_data": {
-        "EventId": 22952,
-        "EventGuid": "13DEBE82-704F-4132-B506-BEBFDB7A1C93",
-        "EventLastModifiedUtc": "2026-12-18T19:53:28.313",
-        "EventRowVersion": "AAAAAOhk2QY=",
-        "EventBodyId": 5316,
-        "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
-        "EventDate": "2027-02-09T00:00:00",
-        "EventTime": "10:00 AM",
+        "EventId": 22967,
+        "EventGuid": "2D48F376-A978-4DCC-A6FD-C37A15A733C8",
+        "EventLastModifiedUtc": "2026-12-23T20:35:56.707",
+        "EventRowVersion": "AAAAAOhlQzc=",
+        "EventBodyId": 34,
+        "EventBodyName": "Subcommittee on Zoning and Franchises",
+        "EventDate": "2027-02-23T00:00:00",
+        "EventTime": "11:00 AM",
         "EventVideoStatus": "Public",
         "EventAgendaStatusId": 2,
         "EventAgendaStatusName": "Final",
         "EventMinutesStatusId": 1,
         "EventMinutesStatusName": "Draft",
-        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22952_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-09_Committee_Agenda.pdf",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22967_A_Subcommittee_on_Zoning_and_Franchises_27-02-23_Committee_Agenda.pdf",
         "EventMinutesFile": null,
-        "EventAgendaLastPublishedUTC": "2026-12-18T19:53:28.19",
+        "EventAgendaLastPublishedUTC": "2026-12-23T20:35:56.583",
         "EventMinutesLastPublishedUTC": null,
         "EventComment": null,
         "EventVideoPath": null,
         "EventMedia": null,
-        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22952&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22967&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
         "EventItems": [],
-        "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
+        "SyntheticMeetingTopic": "See Land Use Calendar"
       },
-      "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-      "last_significant_change_timestamp": "2026-12-19T14:07:39.841493",
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
       "rescheduled_event_details_if_deferred": null,
-      "processing_tags": [],
+      "processing_tags": [
+        "newly_added"
+      ],
       "last_alert_type": "new",
-      "last_alert_timestamp": "2026-12-19T14:07:39.841493",
-      "user_facing_tags": []
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
+    },
+    {
+      "event_data": {
+        "EventId": 22968,
+        "EventGuid": "679C7F52-6AAF-4DE1-B641-9F83967BE806",
+        "EventLastModifiedUtc": "2026-12-23T20:37:17.34",
+        "EventRowVersion": "AAAAAOhlQ2c=",
+        "EventBodyId": 17,
+        "EventBodyName": "Committee on Land Use",
+        "EventDate": "2027-02-23T00:00:00",
+        "EventTime": "11:30 AM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22968_A_Committee_on_Land_Use_27-02-23_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-23T20:37:17.247",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": null,
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22968&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "See Land Use Calendar"
+      },
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": null,
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
     },
     {
       "event_data": {
@@ -850,8 +1120,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -860,6 +1130,92 @@
       "last_alert_type": "new",
       "last_alert_timestamp": "2026-11-12T16:24:31.723882",
       "user_facing_tags": []
+    },
+    {
+      "event_data": {
+        "EventId": 22966,
+        "EventGuid": "D2538BFC-EDC2-47BC-A9A3-403FF20D2D19",
+        "EventLastModifiedUtc": "2026-12-23T20:37:58.64",
+        "EventRowVersion": "AAAAAOhlQ30=",
+        "EventBodyId": 34,
+        "EventBodyName": "Subcommittee on Zoning and Franchises",
+        "EventDate": "2027-03-09T00:00:00",
+        "EventTime": "11:00 AM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/3/22966_A_Subcommittee_on_Zoning_and_Franchises_27-03-09_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-23T20:37:58.573",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": null,
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22966&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "See Land Use Calendar"
+      },
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": null,
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
+    },
+    {
+      "event_data": {
+        "EventId": 22969,
+        "EventGuid": "85FDBF82-2A3E-4C1D-A276-EEECD0BAF56C",
+        "EventLastModifiedUtc": "2026-12-23T20:39:24.537",
+        "EventRowVersion": "AAAAAOhlQ7U=",
+        "EventBodyId": 17,
+        "EventBodyName": "Committee on Land Use",
+        "EventDate": "2027-03-09T00:00:00",
+        "EventTime": "11:30 AM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/3/22969_A_Committee_on_Land_Use_27-03-09_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-23T20:39:24.447",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": null,
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22969&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "See Land Use Calendar"
+      },
+      "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+      "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": null,
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-24T15:42:33.243078",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
     },
     {
       "event_data": {
@@ -889,8 +1245,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -928,8 +1284,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+      "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+      "last_processed_timestamp": "2026-12-24T15:42:33.243078",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -943,16 +1299,324 @@
   "updates_since_last_run": [
     {
       "type": "new",
-      "alert_timestamp": "2026-12-23T15:46:41.234790",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
       "data": {
         "event_data": {
-          "EventId": 22954,
-          "EventGuid": "CC0033A5-083F-40D8-B331-4CF2CF15626D",
-          "EventLastModifiedUtc": "2026-12-22T17:08:44.79",
-          "EventRowVersion": "AAAAAOhlFcg=",
-          "EventBodyId": 5313,
-          "EventBodyName": "Subcommittee on Early Childhood Education",
+          "EventId": 22969,
+          "EventGuid": "85FDBF82-2A3E-4C1D-A276-EEECD0BAF56C",
+          "EventLastModifiedUtc": "2026-12-23T20:39:24.537",
+          "EventRowVersion": "AAAAAOhlQ7U=",
+          "EventBodyId": 17,
+          "EventBodyName": "Committee on Land Use",
+          "EventDate": "2027-03-09T00:00:00",
+          "EventTime": "11:30 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/3/22969_A_Committee_on_Land_Use_27-03-09_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:39:24.447",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22969&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22966,
+          "EventGuid": "D2538BFC-EDC2-47BC-A9A3-403FF20D2D19",
+          "EventLastModifiedUtc": "2026-12-23T20:37:58.64",
+          "EventRowVersion": "AAAAAOhlQ30=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-03-09T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/3/22966_A_Subcommittee_on_Zoning_and_Franchises_27-03-09_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:37:58.573",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22966&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22968,
+          "EventGuid": "679C7F52-6AAF-4DE1-B641-9F83967BE806",
+          "EventLastModifiedUtc": "2026-12-23T20:37:17.34",
+          "EventRowVersion": "AAAAAOhlQ2c=",
+          "EventBodyId": 17,
+          "EventBodyName": "Committee on Land Use",
+          "EventDate": "2027-02-23T00:00:00",
+          "EventTime": "11:30 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22968_A_Committee_on_Land_Use_27-02-23_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:37:17.247",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22968&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22967,
+          "EventGuid": "2D48F376-A978-4DCC-A6FD-C37A15A733C8",
+          "EventLastModifiedUtc": "2026-12-23T20:35:56.707",
+          "EventRowVersion": "AAAAAOhlQzc=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-02-23T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22967_A_Subcommittee_on_Zoning_and_Franchises_27-02-23_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:35:56.583",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22967&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "deferred",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22952,
+          "EventGuid": "13DEBE82-704F-4132-B506-BEBFDB7A1C93",
+          "EventLastModifiedUtc": "2026-12-23T18:19:25.133",
+          "EventRowVersion": "AAAAAOhlRbk=",
+          "EventBodyId": 5316,
+          "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
+          "EventDate": "2027-02-09T00:00:00",
+          "EventTime": "10:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 4,
+          "EventAgendaStatusName": "Deferred",
+          "EventMinutesStatusId": 4,
+          "EventMinutesStatusName": "Deferred",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22952_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-09_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T18:19:24.99",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22952&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
+        },
+        "first_seen_timestamp": "2026-12-19T14:07:39.841493",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "deferred_pending_match",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "became_deferred"
+        ],
+        "last_alert_type": "deferred",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22962,
+          "EventGuid": "26F9CDEF-07E8-49B0-B11A-A6FFA66EE668",
+          "EventLastModifiedUtc": "2026-12-23T18:27:52.95",
+          "EventRowVersion": "AAAAAOhlPb8=",
+          "EventBodyId": 5316,
+          "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
+          "EventDate": "2027-02-03T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22962_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-03_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T18:27:52.883",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22962&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22964,
+          "EventGuid": "83BC79A0-4048-48C4-AFF9-612866B7576A",
+          "EventLastModifiedUtc": "2026-12-23T19:40:42.837",
+          "EventRowVersion": "AAAAAOhlQWM=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
           "EventDate": "2027-01-27T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22964_A_Subcommittee_on_Zoning_and_Franchises_27-01-27_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T19:40:42.713",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22964&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22960,
+          "EventGuid": "EC0895FB-D62B-4DAA-9A1F-4F945EEB6C70",
+          "EventLastModifiedUtc": "2026-12-23T18:11:11.41",
+          "EventRowVersion": "AAAAAOhlPOg=",
+          "EventBodyId": 14,
+          "EventBodyName": "Committee on Health",
+          "EventDate": "2027-01-19T00:00:00",
           "EventTime": "10:00 AM",
           "EventVideoStatus": "Public",
           "EventAgendaStatusId": 2,
@@ -960,28 +1624,160 @@
           "EventMinutesStatusId": 1,
           "EventMinutesStatusName": "Draft",
           "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22954_A_Subcommittee_on_Early_Childhood_Education_27-01-27_Committee_Agenda.pdf",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22960_A_Committee_on_Health_27-01-19_Committee_Agenda.pdf",
           "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-12-22T17:08:44.693",
+          "EventAgendaLastPublishedUTC": "2026-12-23T18:11:11.287",
           "EventMinutesLastPublishedUTC": null,
           "EventComment": null,
           "EventVideoPath": null,
           "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22954&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22960&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
           "EventItems": [],
-          "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
+          "SyntheticMeetingTopic": "Oversight - Leveraging Data to Improve Public Health Outcomes in New York City."
         },
-        "first_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-        "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22971,
+          "EventGuid": "65FFD7C2-CD70-4B9C-9AF5-AA011A33B9EB",
+          "EventLastModifiedUtc": "2026-12-24T02:47:02.543",
+          "EventRowVersion": "AAAAAOhlRUo=",
+          "EventBodyId": 5212,
+          "EventBodyName": "Committee on Public Housing",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22971_A_Committee_on_Public_Housing_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-24T02:47:02.433",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Immigration.",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22971&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22972,
+          "EventGuid": "4F82B13A-D856-4D2F-A244-9C40B4F07959",
+          "EventLastModifiedUtc": "2026-12-24T02:48:05.473",
+          "EventRowVersion": "AAAAAOhlRZ4=",
+          "EventBodyId": 5119,
+          "EventBodyName": "Committee on Immigration",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22972_A_Committee_on_Immigration_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-24T02:48:05.39",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Public Housing",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22972&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22963,
+          "EventGuid": "A7CDC56A-C03F-451F-BF9B-B1FB38D46026",
+          "EventLastModifiedUtc": "2026-12-23T19:39:23.167",
+          "EventRowVersion": "AAAAAOhlQSY=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-01-13T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22963_A_Subcommittee_on_Zoning_and_Franchises_27-01-13_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T19:39:23.06",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22963&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
-          "original_event_id": "22907",
-          "original_date": "2027-01-14T00:00:00",
-          "original_time": "1:00 PM",
+          "original_event_id": "22927",
+          "original_date": "2027-01-12T00:00:00",
+          "original_time": "11:00 AM",
           "original_status_when_deferred": "Deferred",
-          "match_timestamp": "2026-12-23T15:46:41.234790"
+          "match_timestamp": "2026-12-24T15:42:33.243078"
         },
         "rescheduled_event_details_if_deferred": null,
         "processing_tags": [
@@ -989,64 +1785,606 @@
           "newly_added_as_reschedule_target"
         ],
         "last_alert_type": "new",
-        "last_alert_timestamp": "2026-12-23T15:46:41.234790"
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
       }
     },
     {
       "type": "deferred",
-      "alert_timestamp": "2026-12-23T15:46:41.234790",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
       "data": {
         "event_data": {
-          "EventId": 22907,
-          "EventGuid": "510692FB-3D1C-4FAA-9DF6-BA6A2F06CA32",
-          "EventLastModifiedUtc": "2026-12-22T16:57:38.503",
-          "EventRowVersion": "AAAAAOhlM7w=",
-          "EventBodyId": 5313,
-          "EventBodyName": "Subcommittee on Early Childhood Education",
-          "EventDate": "2027-01-14T00:00:00",
-          "EventTime": "1:00 PM",
+          "EventId": 22927,
+          "EventGuid": "AF554DE1-612D-4469-BD7D-63DCE895AA0E",
+          "EventLastModifiedUtc": "2026-12-23T19:20:44.04",
+          "EventRowVersion": "AAAAAOhlRag=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-01-12T00:00:00",
+          "EventTime": "11:00 AM",
           "EventVideoStatus": "Public",
           "EventAgendaStatusId": 4,
           "EventAgendaStatusName": "Deferred",
           "EventMinutesStatusId": 4,
           "EventMinutesStatusName": "Deferred",
-          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22907_A_Subcommittee_on_Early_Childhood_Education_27-01-14_Committee_Agenda.pdf",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22927_A_Subcommittee_on_Zoning_and_Franchises_27-01-12_Committee_Agenda.pdf",
           "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-12-22T16:57:38.38",
+          "EventAgendaLastPublishedUTC": "2026-12-23T19:20:43.907",
           "EventMinutesLastPublishedUTC": null,
           "EventComment": null,
           "EventVideoPath": null,
           "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22907&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22927&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
           "EventItems": [],
-          "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
+          "SyntheticMeetingTopic": "See Land Use Calendar"
         },
-        "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-        "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
+        "first_seen_timestamp": "2026-12-04T16:29:49.168819",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
         "rescheduled_event_details_if_deferred": {
-          "matched_event_id": "22954",
-          "new_date": "2027-01-27T00:00:00",
-          "new_time": "10:00 AM",
-          "new_location": "250 Broadway - 8th Floor - Hearing Room 1",
-          "match_timestamp": "2026-12-23T15:46:41.234790"
+          "matched_event_id": "22963",
+          "new_date": "2027-01-13T00:00:00",
+          "new_time": "11:00 AM",
+          "new_location": "250 Broadway - 8th Floor - Hearing Room 3",
+          "match_timestamp": "2026-12-24T15:42:33.243078"
         },
         "processing_tags": [
           "became_deferred",
           "became_rescheduled_match_found_for_original"
         ],
         "last_alert_type": "deferred",
-        "last_alert_timestamp": "2026-12-23T15:46:41.234790"
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
       }
     }
   ],
   "updates_last_7_days": [
     {
       "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22969,
+          "EventGuid": "85FDBF82-2A3E-4C1D-A276-EEECD0BAF56C",
+          "EventLastModifiedUtc": "2026-12-23T20:39:24.537",
+          "EventRowVersion": "AAAAAOhlQ7U=",
+          "EventBodyId": 17,
+          "EventBodyName": "Committee on Land Use",
+          "EventDate": "2027-03-09T00:00:00",
+          "EventTime": "11:30 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/3/22969_A_Committee_on_Land_Use_27-03-09_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:39:24.447",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22969&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22966,
+          "EventGuid": "D2538BFC-EDC2-47BC-A9A3-403FF20D2D19",
+          "EventLastModifiedUtc": "2026-12-23T20:37:58.64",
+          "EventRowVersion": "AAAAAOhlQ30=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-03-09T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/3/22966_A_Subcommittee_on_Zoning_and_Franchises_27-03-09_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:37:58.573",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22966&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22968,
+          "EventGuid": "679C7F52-6AAF-4DE1-B641-9F83967BE806",
+          "EventLastModifiedUtc": "2026-12-23T20:37:17.34",
+          "EventRowVersion": "AAAAAOhlQ2c=",
+          "EventBodyId": 17,
+          "EventBodyName": "Committee on Land Use",
+          "EventDate": "2027-02-23T00:00:00",
+          "EventTime": "11:30 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22968_A_Committee_on_Land_Use_27-02-23_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:37:17.247",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22968&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22967,
+          "EventGuid": "2D48F376-A978-4DCC-A6FD-C37A15A733C8",
+          "EventLastModifiedUtc": "2026-12-23T20:35:56.707",
+          "EventRowVersion": "AAAAAOhlQzc=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-02-23T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22967_A_Subcommittee_on_Zoning_and_Franchises_27-02-23_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:35:56.583",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22967&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "deferred",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22952,
+          "EventGuid": "13DEBE82-704F-4132-B506-BEBFDB7A1C93",
+          "EventLastModifiedUtc": "2026-12-23T18:19:25.133",
+          "EventRowVersion": "AAAAAOhlRbk=",
+          "EventBodyId": 5316,
+          "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
+          "EventDate": "2027-02-09T00:00:00",
+          "EventTime": "10:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 4,
+          "EventAgendaStatusName": "Deferred",
+          "EventMinutesStatusId": 4,
+          "EventMinutesStatusName": "Deferred",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22952_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-09_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T18:19:24.99",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22952&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
+        },
+        "first_seen_timestamp": "2026-12-19T14:07:39.841493",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "deferred_pending_match",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "became_deferred"
+        ],
+        "last_alert_type": "deferred",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22962,
+          "EventGuid": "26F9CDEF-07E8-49B0-B11A-A6FFA66EE668",
+          "EventLastModifiedUtc": "2026-12-23T18:27:52.95",
+          "EventRowVersion": "AAAAAOhlPb8=",
+          "EventBodyId": 5316,
+          "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
+          "EventDate": "2027-02-03T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22962_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-03_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T18:27:52.883",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22962&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22964,
+          "EventGuid": "83BC79A0-4048-48C4-AFF9-612866B7576A",
+          "EventLastModifiedUtc": "2026-12-23T19:40:42.837",
+          "EventRowVersion": "AAAAAOhlQWM=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-01-27T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22964_A_Subcommittee_on_Zoning_and_Franchises_27-01-27_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T19:40:42.713",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22964&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22960,
+          "EventGuid": "EC0895FB-D62B-4DAA-9A1F-4F945EEB6C70",
+          "EventLastModifiedUtc": "2026-12-23T18:11:11.41",
+          "EventRowVersion": "AAAAAOhlPOg=",
+          "EventBodyId": 14,
+          "EventBodyName": "Committee on Health",
+          "EventDate": "2027-01-19T00:00:00",
+          "EventTime": "10:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22960_A_Committee_on_Health_27-01-19_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T18:11:11.287",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22960&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Leveraging Data to Improve Public Health Outcomes in New York City."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22971,
+          "EventGuid": "65FFD7C2-CD70-4B9C-9AF5-AA011A33B9EB",
+          "EventLastModifiedUtc": "2026-12-24T02:47:02.543",
+          "EventRowVersion": "AAAAAOhlRUo=",
+          "EventBodyId": 5212,
+          "EventBodyName": "Committee on Public Housing",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22971_A_Committee_on_Public_Housing_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-24T02:47:02.433",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Immigration.",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22971&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22972,
+          "EventGuid": "4F82B13A-D856-4D2F-A244-9C40B4F07959",
+          "EventLastModifiedUtc": "2026-12-24T02:48:05.473",
+          "EventRowVersion": "AAAAAOhlRZ4=",
+          "EventBodyId": 5119,
+          "EventBodyName": "Committee on Immigration",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22972_A_Committee_on_Immigration_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-24T02:48:05.39",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Public Housing",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22972&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22963,
+          "EventGuid": "A7CDC56A-C03F-451F-BF9B-B1FB38D46026",
+          "EventLastModifiedUtc": "2026-12-23T19:39:23.167",
+          "EventRowVersion": "AAAAAOhlQSY=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-01-13T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22963_A_Subcommittee_on_Zoning_and_Franchises_27-01-13_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T19:39:23.06",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22963&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": {
+          "original_event_id": "22927",
+          "original_date": "2027-01-12T00:00:00",
+          "original_time": "11:00 AM",
+          "original_status_when_deferred": "Deferred",
+          "match_timestamp": "2026-12-24T15:42:33.243078"
+        },
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added",
+          "newly_added_as_reschedule_target"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "deferred",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22927,
+          "EventGuid": "AF554DE1-612D-4469-BD7D-63DCE895AA0E",
+          "EventLastModifiedUtc": "2026-12-23T19:20:44.04",
+          "EventRowVersion": "AAAAAOhlRag=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-01-12T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 4,
+          "EventAgendaStatusName": "Deferred",
+          "EventMinutesStatusId": 4,
+          "EventMinutesStatusName": "Deferred",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22927_A_Subcommittee_on_Zoning_and_Franchises_27-01-12_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T19:20:43.907",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22927&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-04T16:29:49.168819",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "deferred_rescheduled_internal",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": {
+          "matched_event_id": "22963",
+          "new_date": "2027-01-13T00:00:00",
+          "new_time": "11:00 AM",
+          "new_location": "250 Broadway - 8th Floor - Hearing Room 3",
+          "match_timestamp": "2026-12-24T15:42:33.243078"
+        },
+        "processing_tags": [
+          "became_deferred",
+          "became_rescheduled_match_found_for_original"
+        ],
+        "last_alert_type": "deferred",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
       "alert_timestamp": "2026-12-23T15:46:41.234790",
       "data": {
         "event_data": {
@@ -1076,8 +2414,8 @@
           "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
         },
         "first_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -1088,10 +2426,7 @@
           "match_timestamp": "2026-12-23T15:46:41.234790"
         },
         "rescheduled_event_details_if_deferred": null,
-        "processing_tags": [
-          "newly_added",
-          "newly_added_as_reschedule_target"
-        ],
+        "processing_tags": [],
         "last_alert_type": "new",
         "last_alert_timestamp": "2026-12-23T15:46:41.234790"
       }
@@ -1127,8 +2462,8 @@
           "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -1139,10 +2474,7 @@
           "new_location": "250 Broadway - 8th Floor - Hearing Room 1",
           "match_timestamp": "2026-12-23T15:46:41.234790"
         },
-        "processing_tags": [
-          "became_deferred",
-          "became_rescheduled_match_found_for_original"
-        ],
+        "processing_tags": [],
         "last_alert_type": "deferred",
         "last_alert_timestamp": "2026-12-23T15:46:41.234790"
       }
@@ -1178,8 +2510,8 @@
           "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
         },
         "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1220,8 +2552,8 @@
           "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
         },
         "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1262,8 +2594,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-21T17:53:54.575138",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-21T17:53:54.575138",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -1277,48 +2609,6 @@
         "processing_tags": [],
         "last_alert_type": "new",
         "last_alert_timestamp": "2026-12-21T17:53:54.575138"
-      }
-    },
-    {
-      "type": "new",
-      "alert_timestamp": "2026-12-19T14:07:39.841493",
-      "data": {
-        "event_data": {
-          "EventId": 22952,
-          "EventGuid": "13DEBE82-704F-4132-B506-BEBFDB7A1C93",
-          "EventLastModifiedUtc": "2026-12-18T19:53:28.313",
-          "EventRowVersion": "AAAAAOhk2QY=",
-          "EventBodyId": 5316,
-          "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
-          "EventDate": "2027-02-09T00:00:00",
-          "EventTime": "10:00 AM",
-          "EventVideoStatus": "Public",
-          "EventAgendaStatusId": 2,
-          "EventAgendaStatusName": "Final",
-          "EventMinutesStatusId": 1,
-          "EventMinutesStatusName": "Draft",
-          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22952_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-09_Committee_Agenda.pdf",
-          "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-12-18T19:53:28.19",
-          "EventMinutesLastPublishedUTC": null,
-          "EventComment": null,
-          "EventVideoPath": null,
-          "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22952&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-          "EventItems": [],
-          "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
-        },
-        "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-        "last_significant_change_timestamp": "2026-12-19T14:07:39.841493",
-        "current_status": "active",
-        "original_event_details_if_rescheduled": null,
-        "rescheduled_event_details_if_deferred": null,
-        "processing_tags": [],
-        "last_alert_type": "new",
-        "last_alert_timestamp": "2026-12-19T14:07:39.841493"
       }
     },
     {
@@ -1352,8 +2642,8 @@
           "SyntheticMeetingTopic": "Oversight - The Status of Microgrants for Survivors of Domestic and Gender Based Violence and Culturally Specific Gender Based Violence Initiatives."
         },
         "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-19T14:07:39.841493",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1394,8 +2684,8 @@
           "SyntheticMeetingTopic": "Roll Call"
         },
         "first_seen_timestamp": "2026-12-18T14:59:45.190993",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-18T14:59:45.190993",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1403,54 +2693,554 @@
         "processing_tags": [],
         "last_alert_type": "new",
         "last_alert_timestamp": "2026-12-18T14:59:45.190993"
-      }
-    },
-    {
-      "type": "new",
-      "alert_timestamp": "2026-12-16T18:55:54.362446",
-      "data": {
-        "event_data": {
-          "EventId": 22948,
-          "EventGuid": "5B8D3004-FA16-4049-8782-A646C429074E",
-          "EventLastModifiedUtc": "2026-12-16T17:00:12.45",
-          "EventRowVersion": "AAAAAOhjoNA=",
-          "EventBodyId": 15,
-          "EventBodyName": "Committee on Higher Education",
-          "EventDate": "2027-01-28T00:00:00",
-          "EventTime": "10:00 AM",
-          "EventVideoStatus": "Public",
-          "EventAgendaStatusId": 2,
-          "EventAgendaStatusName": "Final",
-          "EventMinutesStatusId": 1,
-          "EventMinutesStatusName": "Draft",
-          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22948_A_Committee_on_Higher_Education_27-01-28_Committee_Agenda.pdf",
-          "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-12-16T17:00:12.32",
-          "EventMinutesLastPublishedUTC": null,
-          "EventComment": null,
-          "EventVideoPath": null,
-          "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22948&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-          "EventItems": [],
-          "SyntheticMeetingTopic": "Oversight - Macaulay Honors College at 25."
-        },
-        "first_seen_timestamp": "2026-12-16T18:55:54.362446",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-        "last_significant_change_timestamp": "2026-12-16T18:55:54.362446",
-        "current_status": "active",
-        "original_event_details_if_rescheduled": null,
-        "rescheduled_event_details_if_deferred": null,
-        "processing_tags": [],
-        "last_alert_type": "new",
-        "last_alert_timestamp": "2026-12-16T18:55:54.362446"
       }
     }
   ],
   "updates_last_30_days": [
     {
       "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22969,
+          "EventGuid": "85FDBF82-2A3E-4C1D-A276-EEECD0BAF56C",
+          "EventLastModifiedUtc": "2026-12-23T20:39:24.537",
+          "EventRowVersion": "AAAAAOhlQ7U=",
+          "EventBodyId": 17,
+          "EventBodyName": "Committee on Land Use",
+          "EventDate": "2027-03-09T00:00:00",
+          "EventTime": "11:30 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/3/22969_A_Committee_on_Land_Use_27-03-09_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:39:24.447",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22969&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22966,
+          "EventGuid": "D2538BFC-EDC2-47BC-A9A3-403FF20D2D19",
+          "EventLastModifiedUtc": "2026-12-23T20:37:58.64",
+          "EventRowVersion": "AAAAAOhlQ30=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-03-09T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/3/22966_A_Subcommittee_on_Zoning_and_Franchises_27-03-09_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:37:58.573",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22966&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22968,
+          "EventGuid": "679C7F52-6AAF-4DE1-B641-9F83967BE806",
+          "EventLastModifiedUtc": "2026-12-23T20:37:17.34",
+          "EventRowVersion": "AAAAAOhlQ2c=",
+          "EventBodyId": 17,
+          "EventBodyName": "Committee on Land Use",
+          "EventDate": "2027-02-23T00:00:00",
+          "EventTime": "11:30 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22968_A_Committee_on_Land_Use_27-02-23_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:37:17.247",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22968&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22967,
+          "EventGuid": "2D48F376-A978-4DCC-A6FD-C37A15A733C8",
+          "EventLastModifiedUtc": "2026-12-23T20:35:56.707",
+          "EventRowVersion": "AAAAAOhlQzc=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-02-23T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22967_A_Subcommittee_on_Zoning_and_Franchises_27-02-23_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T20:35:56.583",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22967&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "deferred",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22952,
+          "EventGuid": "13DEBE82-704F-4132-B506-BEBFDB7A1C93",
+          "EventLastModifiedUtc": "2026-12-23T18:19:25.133",
+          "EventRowVersion": "AAAAAOhlRbk=",
+          "EventBodyId": 5316,
+          "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
+          "EventDate": "2027-02-09T00:00:00",
+          "EventTime": "10:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 4,
+          "EventAgendaStatusName": "Deferred",
+          "EventMinutesStatusId": 4,
+          "EventMinutesStatusName": "Deferred",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22952_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-09_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T18:19:24.99",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22952&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
+        },
+        "first_seen_timestamp": "2026-12-19T14:07:39.841493",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "deferred_pending_match",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "became_deferred"
+        ],
+        "last_alert_type": "deferred",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22962,
+          "EventGuid": "26F9CDEF-07E8-49B0-B11A-A6FFA66EE668",
+          "EventLastModifiedUtc": "2026-12-23T18:27:52.95",
+          "EventRowVersion": "AAAAAOhlPb8=",
+          "EventBodyId": 5316,
+          "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
+          "EventDate": "2027-02-03T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22962_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-03_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T18:27:52.883",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22962&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22964,
+          "EventGuid": "83BC79A0-4048-48C4-AFF9-612866B7576A",
+          "EventLastModifiedUtc": "2026-12-23T19:40:42.837",
+          "EventRowVersion": "AAAAAOhlQWM=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-01-27T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22964_A_Subcommittee_on_Zoning_and_Franchises_27-01-27_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T19:40:42.713",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22964&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22960,
+          "EventGuid": "EC0895FB-D62B-4DAA-9A1F-4F945EEB6C70",
+          "EventLastModifiedUtc": "2026-12-23T18:11:11.41",
+          "EventRowVersion": "AAAAAOhlPOg=",
+          "EventBodyId": 14,
+          "EventBodyName": "Committee on Health",
+          "EventDate": "2027-01-19T00:00:00",
+          "EventTime": "10:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22960_A_Committee_on_Health_27-01-19_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T18:11:11.287",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22960&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Leveraging Data to Improve Public Health Outcomes in New York City."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22971,
+          "EventGuid": "65FFD7C2-CD70-4B9C-9AF5-AA011A33B9EB",
+          "EventLastModifiedUtc": "2026-12-24T02:47:02.543",
+          "EventRowVersion": "AAAAAOhlRUo=",
+          "EventBodyId": 5212,
+          "EventBodyName": "Committee on Public Housing",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22971_A_Committee_on_Public_Housing_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-24T02:47:02.433",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Immigration.",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22971&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22972,
+          "EventGuid": "4F82B13A-D856-4D2F-A244-9C40B4F07959",
+          "EventLastModifiedUtc": "2026-12-24T02:48:05.473",
+          "EventRowVersion": "AAAAAOhlRZ4=",
+          "EventBodyId": 5119,
+          "EventBodyName": "Committee on Immigration",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22972_A_Committee_on_Immigration_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-24T02:48:05.39",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Public Housing",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22972&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22963,
+          "EventGuid": "A7CDC56A-C03F-451F-BF9B-B1FB38D46026",
+          "EventLastModifiedUtc": "2026-12-23T19:39:23.167",
+          "EventRowVersion": "AAAAAOhlQSY=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-01-13T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22963_A_Subcommittee_on_Zoning_and_Franchises_27-01-13_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T19:39:23.06",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22963&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": {
+          "original_event_id": "22927",
+          "original_date": "2027-01-12T00:00:00",
+          "original_time": "11:00 AM",
+          "original_status_when_deferred": "Deferred",
+          "match_timestamp": "2026-12-24T15:42:33.243078"
+        },
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added",
+          "newly_added_as_reschedule_target"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "deferred",
+      "alert_timestamp": "2026-12-24T15:42:33.243078",
+      "data": {
+        "event_data": {
+          "EventId": 22927,
+          "EventGuid": "AF554DE1-612D-4469-BD7D-63DCE895AA0E",
+          "EventLastModifiedUtc": "2026-12-23T19:20:44.04",
+          "EventRowVersion": "AAAAAOhlRag=",
+          "EventBodyId": 34,
+          "EventBodyName": "Subcommittee on Zoning and Franchises",
+          "EventDate": "2027-01-12T00:00:00",
+          "EventTime": "11:00 AM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 4,
+          "EventAgendaStatusName": "Deferred",
+          "EventMinutesStatusId": 4,
+          "EventMinutesStatusName": "Deferred",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22927_A_Subcommittee_on_Zoning_and_Franchises_27-01-12_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-23T19:20:43.907",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": null,
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22927&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "See Land Use Calendar"
+        },
+        "first_seen_timestamp": "2026-12-04T16:29:49.168819",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
+        "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
+        "current_status": "deferred_rescheduled_internal",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": {
+          "matched_event_id": "22963",
+          "new_date": "2027-01-13T00:00:00",
+          "new_time": "11:00 AM",
+          "new_location": "250 Broadway - 8th Floor - Hearing Room 3",
+          "match_timestamp": "2026-12-24T15:42:33.243078"
+        },
+        "processing_tags": [
+          "became_deferred",
+          "became_rescheduled_match_found_for_original"
+        ],
+        "last_alert_type": "deferred",
+        "last_alert_timestamp": "2026-12-24T15:42:33.243078"
+      }
+    },
+    {
+      "type": "new",
       "alert_timestamp": "2026-12-23T15:46:41.234790",
       "data": {
         "event_data": {
@@ -1480,8 +3270,8 @@
           "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
         },
         "first_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -1492,10 +3282,7 @@
           "match_timestamp": "2026-12-23T15:46:41.234790"
         },
         "rescheduled_event_details_if_deferred": null,
-        "processing_tags": [
-          "newly_added",
-          "newly_added_as_reschedule_target"
-        ],
+        "processing_tags": [],
         "last_alert_type": "new",
         "last_alert_timestamp": "2026-12-23T15:46:41.234790"
       }
@@ -1531,8 +3318,8 @@
           "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -1543,10 +3330,7 @@
           "new_location": "250 Broadway - 8th Floor - Hearing Room 1",
           "match_timestamp": "2026-12-23T15:46:41.234790"
         },
-        "processing_tags": [
-          "became_deferred",
-          "became_rescheduled_match_found_for_original"
-        ],
+        "processing_tags": [],
         "last_alert_type": "deferred",
         "last_alert_timestamp": "2026-12-23T15:46:41.234790"
       }
@@ -1582,8 +3366,8 @@
           "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
         },
         "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1624,8 +3408,8 @@
           "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
         },
         "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1666,8 +3450,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-21T17:53:54.575138",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-21T17:53:54.575138",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -1681,48 +3465,6 @@
         "processing_tags": [],
         "last_alert_type": "new",
         "last_alert_timestamp": "2026-12-21T17:53:54.575138"
-      }
-    },
-    {
-      "type": "new",
-      "alert_timestamp": "2026-12-19T14:07:39.841493",
-      "data": {
-        "event_data": {
-          "EventId": 22952,
-          "EventGuid": "13DEBE82-704F-4132-B506-BEBFDB7A1C93",
-          "EventLastModifiedUtc": "2026-12-18T19:53:28.313",
-          "EventRowVersion": "AAAAAOhk2QY=",
-          "EventBodyId": 5316,
-          "EventBodyName": "Committee on Cultural Affairs, Libraries and International Relations",
-          "EventDate": "2027-02-09T00:00:00",
-          "EventTime": "10:00 AM",
-          "EventVideoStatus": "Public",
-          "EventAgendaStatusId": 2,
-          "EventAgendaStatusName": "Final",
-          "EventMinutesStatusId": 1,
-          "EventMinutesStatusName": "Draft",
-          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/2/22952_A_Committee_on_Cultural_Affairs%2C_Libraries_and_International_Relations_27-02-09_Committee_Agenda.pdf",
-          "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-12-18T19:53:28.19",
-          "EventMinutesLastPublishedUTC": null,
-          "EventComment": null,
-          "EventVideoPath": null,
-          "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22952&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-          "EventItems": [],
-          "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
-        },
-        "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-        "last_significant_change_timestamp": "2026-12-19T14:07:39.841493",
-        "current_status": "active",
-        "original_event_details_if_rescheduled": null,
-        "rescheduled_event_details_if_deferred": null,
-        "processing_tags": [],
-        "last_alert_type": "new",
-        "last_alert_timestamp": "2026-12-19T14:07:39.841493"
       }
     },
     {
@@ -1756,8 +3498,8 @@
           "SyntheticMeetingTopic": "Oversight - The Status of Microgrants for Survivors of Domestic and Gender Based Violence and Culturally Specific Gender Based Violence Initiatives."
         },
         "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-19T14:07:39.841493",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1798,8 +3540,8 @@
           "SyntheticMeetingTopic": "Roll Call"
         },
         "first_seen_timestamp": "2026-12-18T14:59:45.190993",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-18T14:59:45.190993",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1840,8 +3582,8 @@
           "SyntheticMeetingTopic": "Oversight - Macaulay Honors College at 25."
         },
         "first_seen_timestamp": "2026-12-16T18:55:54.362446",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-16T18:55:54.362446",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1882,8 +3624,8 @@
           "SyntheticMeetingTopic": "Ligia M. Guallpa, New York City Taxi and Limousine Commission."
         },
         "first_seen_timestamp": "2026-12-16T03:43:11.618305",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-16T03:43:11.618305",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1924,8 +3666,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1966,8 +3708,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -2014,8 +3756,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -2062,8 +3804,8 @@
           "SyntheticMeetingTopic": "Oversight \u2013 Project Open Arms."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2104,8 +3846,8 @@
           "SyntheticMeetingTopic": "Oversight \u2013 Project Open Arms."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2146,8 +3888,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -2194,8 +3936,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-21T17:53:54.575138",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -2242,8 +3984,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2284,8 +4026,8 @@
           "SyntheticMeetingTopic": "The naming of 87 thoroughfares and public places."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2326,8 +4068,8 @@
           "SyntheticMeetingTopic": "Ratify the Convention on the Rights of Persons with Disabilities and to sign and ratify its Optional Protocol, in recognition of the Convention\u2019s 20th anniversary."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2368,8 +4110,8 @@
           "SyntheticMeetingTopic": "Evictions of older adult tenants."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2410,8 +4152,8 @@
           "SyntheticMeetingTopic": "Requiring the licensing of last-mile facility operators."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2452,8 +4194,8 @@
           "SyntheticMeetingTopic": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2494,8 +4236,8 @@
           "SyntheticMeetingTopic": "Designate Kwanzaa as a public holiday in New York."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2536,8 +4278,8 @@
           "SyntheticMeetingTopic": "Cleaning and disinfection requirements for cooling towers."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2578,8 +4320,8 @@
           "SyntheticMeetingTopic": "Oversight - Citywide Racial Equity Planning."
         },
         "first_seen_timestamp": "2026-11-17T17:09:32.539727",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -2620,8 +4362,8 @@
           "SyntheticMeetingTopic": "Oversight - Examining NYC\u2019s Cultural Diplomacy Efforts."
         },
         "first_seen_timestamp": "2026-11-05T15:52:39.404211",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -2662,8 +4404,8 @@
           "SyntheticMeetingTopic": "Oversight - The Use of Artificial Intelligence in Public Health and Healthcare."
         },
         "first_seen_timestamp": "2026-12-05T16:39:21.906726",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-05T16:39:21.906726",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2671,48 +4413,6 @@
         "processing_tags": [],
         "last_alert_type": "new",
         "last_alert_timestamp": "2026-12-05T16:39:21.906726"
-      }
-    },
-    {
-      "type": "new",
-      "alert_timestamp": "2026-12-04T16:29:49.168819",
-      "data": {
-        "event_data": {
-          "EventId": 22927,
-          "EventGuid": "AF554DE1-612D-4469-BD7D-63DCE895AA0E",
-          "EventLastModifiedUtc": "2026-12-03T16:02:54.463",
-          "EventRowVersion": "AAAAAOhfD/c=",
-          "EventBodyId": 34,
-          "EventBodyName": "Subcommittee on Zoning and Franchises",
-          "EventDate": "2027-01-12T00:00:00",
-          "EventTime": "11:00 AM",
-          "EventVideoStatus": "Public",
-          "EventAgendaStatusId": 2,
-          "EventAgendaStatusName": "Final",
-          "EventMinutesStatusId": 1,
-          "EventMinutesStatusName": "Draft",
-          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 3",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22927_A_Subcommittee_on_Zoning_and_Franchises_27-01-12_Committee_Agenda.pdf",
-          "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-12-03T16:02:54.377",
-          "EventMinutesLastPublishedUTC": null,
-          "EventComment": null,
-          "EventVideoPath": null,
-          "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22927&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-          "EventItems": [],
-          "SyntheticMeetingTopic": "See Land Use Calendar"
-        },
-        "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-        "last_significant_change_timestamp": "2026-12-04T16:29:49.168819",
-        "current_status": "active",
-        "original_event_details_if_rescheduled": null,
-        "rescheduled_event_details_if_deferred": null,
-        "processing_tags": [],
-        "last_alert_type": "new",
-        "last_alert_timestamp": "2026-12-04T16:29:49.168819"
       }
     },
     {
@@ -2746,8 +4446,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-11-02T17:30:30.024330",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -2794,8 +4494,8 @@
           "SyntheticMeetingTopic": "Roll Call"
         },
         "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-04T16:29:49.168819",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2836,8 +4536,8 @@
           "SyntheticMeetingTopic": "Records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities."
         },
         "first_seen_timestamp": "2026-12-03T09:32:38.625483",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-03T09:32:38.625483",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2878,8 +4578,8 @@
           "SyntheticMeetingTopic": "Records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities."
         },
         "first_seen_timestamp": "2026-11-20T16:28:15.233601",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-03T09:32:38.625483",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -2920,8 +4620,8 @@
           "SyntheticMeetingTopic": "AGENDA TO BE ANNOUNCED"
         },
         "first_seen_timestamp": "2026-12-02T05:06:53.921638",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2962,8 +4662,8 @@
           "SyntheticMeetingTopic": "Oversight - Closing Rikers."
         },
         "first_seen_timestamp": "2026-12-02T05:06:53.921638",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3004,8 +4704,8 @@
           "SyntheticMeetingTopic": "Adding a 311 complaint category for dog runs."
         },
         "first_seen_timestamp": "2026-12-02T05:06:53.921638",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3046,8 +4746,8 @@
           "SyntheticMeetingTopic": "Establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters."
         },
         "first_seen_timestamp": "2026-12-02T05:06:53.921638",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3088,8 +4788,8 @@
           "SyntheticMeetingTopic": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist."
         },
         "first_seen_timestamp": "2026-11-30T20:35:43.692066",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-30T20:35:43.692066",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3130,8 +4830,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-11-26T17:56:40.210039",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-26T17:56:40.210039",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3172,8 +4872,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-11-26T17:56:40.210039",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-26T17:56:40.210039",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3214,8 +4914,8 @@
           "SyntheticMeetingTopic": "Reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies, and to repeal local law number 101 for the year 2018."
         },
         "first_seen_timestamp": "2026-11-26T17:56:40.210039",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3256,8 +4956,8 @@
           "SyntheticMeetingTopic": "Ligia M. Guallpa, New York City Taxi and Limousine Commission."
         },
         "first_seen_timestamp": "2026-11-26T17:56:40.210039",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-26T17:56:40.210039",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3298,8 +4998,8 @@
           "SyntheticMeetingTopic": "Requiring the department of health and mental hygiene to make medication abortion available at no cost to a patient at all of its sexual health clinics."
         },
         "first_seen_timestamp": "2026-11-25T18:14:22.002051",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-25T18:14:22.002051",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3340,8 +5040,8 @@
           "SyntheticMeetingTopic": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing."
         },
         "first_seen_timestamp": "2026-11-14T14:35:48.446897",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-24T19:09:51.468463",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -3382,8 +5082,8 @@
           "SyntheticMeetingTopic": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing."
         },
         "first_seen_timestamp": "2026-11-14T14:35:48.446897",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-24T19:09:51.468463",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -3424,8 +5124,8 @@
           "SyntheticMeetingTopic": "Oversight - The Costs of Prediction Markets."
         },
         "first_seen_timestamp": "2026-11-24T19:09:51.468463",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-24T19:09:51.468463",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3466,8 +5166,8 @@
           "SyntheticMeetingTopic": "Oversight - The Costs of Prediction Markets."
         },
         "first_seen_timestamp": "2026-11-24T19:09:51.468463",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-24T19:09:51.468463",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3508,8 +5208,8 @@
           "SyntheticMeetingTopic": "Oversight - The School Construction Authority."
         },
         "first_seen_timestamp": "2026-11-24T19:09:51.468463",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3550,8 +5250,8 @@
           "SyntheticMeetingTopic": "Oversight - The Board of Elections and the Campaign Finance Board Performance in the 2025 election."
         },
         "first_seen_timestamp": "2026-11-24T19:09:51.468463",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-24T19:09:51.468463",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3592,8 +5292,8 @@
           "SyntheticMeetingTopic": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing."
         },
         "first_seen_timestamp": "2026-11-24T19:09:51.468463",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-24T19:09:51.468463",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3634,8 +5334,8 @@
           "SyntheticMeetingTopic": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing."
         },
         "first_seen_timestamp": "2026-11-24T19:09:51.468463",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
+        "last_seen_timestamp": "2026-12-24T15:42:33.243078",
+        "last_processed_timestamp": "2026-12-24T15:42:33.243078",
         "last_significant_change_timestamp": "2026-11-24T19:09:51.468463",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3644,95 +5344,11 @@
         "last_alert_type": "new",
         "last_alert_timestamp": "2026-11-24T19:09:51.468463"
       }
-    },
-    {
-      "type": "new",
-      "alert_timestamp": "2026-11-23T19:35:31.381986",
-      "data": {
-        "event_data": {
-          "EventId": 22903,
-          "EventGuid": "129B2149-D530-46EF-B6AD-EF445B569318",
-          "EventLastModifiedUtc": "2026-11-23T16:06:08.31",
-          "EventRowVersion": "AAAAAOhcsEo=",
-          "EventBodyId": 5244,
-          "EventBodyName": "Committee on Women and Gender Equity",
-          "EventDate": "2026-12-10T00:00:00",
-          "EventTime": "10:00 AM",
-          "EventVideoStatus": "Public",
-          "EventAgendaStatusId": 2,
-          "EventAgendaStatusName": "Final",
-          "EventMinutesStatusId": 1,
-          "EventMinutesStatusName": "Draft",
-          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22903_A_Committee_on_Women_and_Gender_Equity_26-12-10_Committee_Agenda.pdf",
-          "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-11-23T16:06:08.187",
-          "EventMinutesLastPublishedUTC": null,
-          "EventComment": "Jointly with the Committee on Public Housing.",
-          "EventVideoPath": null,
-          "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22903&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-          "EventItems": [],
-          "SyntheticMeetingTopic": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC."
-        },
-        "first_seen_timestamp": "2026-11-23T19:35:31.381986",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-        "last_significant_change_timestamp": "2026-11-23T19:35:31.381986",
-        "current_status": "active",
-        "original_event_details_if_rescheduled": null,
-        "rescheduled_event_details_if_deferred": null,
-        "processing_tags": [],
-        "last_alert_type": "new",
-        "last_alert_timestamp": "2026-11-23T19:35:31.381986"
-      }
-    },
-    {
-      "type": "new",
-      "alert_timestamp": "2026-11-23T19:35:31.381986",
-      "data": {
-        "event_data": {
-          "EventId": 22904,
-          "EventGuid": "90D38F71-DF30-468D-97C3-D39C379196BC",
-          "EventLastModifiedUtc": "2026-11-23T16:06:38.21",
-          "EventRowVersion": "AAAAAOhcsGs=",
-          "EventBodyId": 5212,
-          "EventBodyName": "Committee on Public Housing",
-          "EventDate": "2026-12-10T00:00:00",
-          "EventTime": "10:00 AM",
-          "EventVideoStatus": "Public",
-          "EventAgendaStatusId": 2,
-          "EventAgendaStatusName": "Final",
-          "EventMinutesStatusId": 1,
-          "EventMinutesStatusName": "Draft",
-          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2026/12/22904_A_Committee_on_Public_Housing_26-12-10_Committee_Agenda.pdf",
-          "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-11-23T16:06:38.17",
-          "EventMinutesLastPublishedUTC": null,
-          "EventComment": "Jointly with the Committee on Women and Gender Equity",
-          "EventVideoPath": null,
-          "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22904&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-          "EventItems": [],
-          "SyntheticMeetingTopic": "Oversight - Emergency Housing Vouchers for Survivors of Domestic Violence in NYC."
-        },
-        "first_seen_timestamp": "2026-11-23T19:35:31.381986",
-        "last_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_processed_timestamp": "2026-12-23T15:46:41.234790",
-        "last_significant_change_timestamp": "2026-11-23T19:35:31.381986",
-        "current_status": "active",
-        "original_event_details_if_rescheduled": null,
-        "rescheduled_event_details_if_deferred": null,
-        "processing_tags": [],
-        "last_alert_type": "new",
-        "last_alert_timestamp": "2026-11-23T19:35:31.381986"
-      }
     }
   ],
   "cancellation_notices": [],
-  "source_newly_added_ids_count": 1,
-  "source_newly_deferred_ids_count": 1,
+  "source_newly_added_ids_count": 10,
+  "source_newly_deferred_ids_count": 2,
   "source_newly_rescheduled_pairs_count": 1,
   "source_newly_cancelled_ids_count": 0
 }
