@@ -1,5 +1,5 @@
 {
-  "generation_timestamp": "2026-12-29T16:31:10.524128",
+  "generation_timestamp": "2026-12-30T16:56:04.855801",
   "upcoming_hearings": [
     {
       "event_data": {
@@ -29,8 +29,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -68,8 +68,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -107,8 +107,8 @@
         "SyntheticMeetingTopic": "Oversight - Application Process for DSS Benefits."
       },
       "first_seen_timestamp": "2026-11-20T16:28:15.233601",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-11-20T16:28:15.233601",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -146,8 +146,8 @@
         "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
       },
       "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -185,8 +185,8 @@
         "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
       },
       "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -224,8 +224,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": {
@@ -271,8 +271,8 @@
         "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -310,8 +310,8 @@
         "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -320,6 +320,92 @@
       "last_alert_type": "new",
       "last_alert_timestamp": "2026-12-24T15:42:33.243078",
       "user_facing_tags": []
+    },
+    {
+      "event_data": {
+        "EventId": 22946,
+        "EventGuid": "BD9E5327-B989-4B0E-9405-BCE1ACC419BE",
+        "EventLastModifiedUtc": "2026-12-30T16:34:02.84",
+        "EventRowVersion": "AAAAAOhl8HU=",
+        "EventBodyId": 4,
+        "EventBodyName": "Committee on Civil Service and Labor",
+        "EventDate": "2027-01-14T00:00:00",
+        "EventTime": "1:00 PM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 2",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22946_A_Committee_on_Civil_Service_and_Labor_27-01-14_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-30T16:34:02.76",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": "Jointly with the Committee on Disabilities.",
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22946&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "Oversight - The 55-a program and Workers with Disabilities in the City Workforce."
+      },
+      "first_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
+      "last_significant_change_timestamp": "2026-12-30T16:56:04.075042",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": null,
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-30T16:56:04.075042",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
+    },
+    {
+      "event_data": {
+        "EventId": 22947,
+        "EventGuid": "5D749FCF-7DA1-4210-854F-BDDB67D2C815",
+        "EventLastModifiedUtc": "2026-12-30T16:34:48.43",
+        "EventRowVersion": "AAAAAOhl8JY=",
+        "EventBodyId": 5312,
+        "EventBodyName": "Committee on Disabilities",
+        "EventDate": "2027-01-14T00:00:00",
+        "EventTime": "1:00 PM",
+        "EventVideoStatus": "Public",
+        "EventAgendaStatusId": 2,
+        "EventAgendaStatusName": "Final",
+        "EventMinutesStatusId": 1,
+        "EventMinutesStatusName": "Draft",
+        "EventLocation": "250 Broadway - 8th Floor - Hearing Room 2",
+        "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22947_A_Committee_on_Disabilities_27-01-14_Committee_Agenda.pdf",
+        "EventMinutesFile": null,
+        "EventAgendaLastPublishedUTC": "2026-12-30T16:34:48.337",
+        "EventMinutesLastPublishedUTC": null,
+        "EventComment": "Jointly with the Committee on Civil Service and Labor",
+        "EventVideoPath": null,
+        "EventMedia": null,
+        "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22947&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+        "EventItems": [],
+        "SyntheticMeetingTopic": "Oversight - The 55-a program and Workers with Disabilities in the City Workforce."
+      },
+      "first_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
+      "last_significant_change_timestamp": "2026-12-30T16:56:04.075042",
+      "current_status": "active",
+      "original_event_details_if_rescheduled": null,
+      "rescheduled_event_details_if_deferred": null,
+      "processing_tags": [
+        "newly_added"
+      ],
+      "last_alert_type": "new",
+      "last_alert_timestamp": "2026-12-30T16:56:04.075042",
+      "user_facing_tags": [
+        "new_hearing_tag"
+      ]
     },
     {
       "event_data": {
@@ -349,8 +435,8 @@
         "SyntheticMeetingTopic": "Oversight - Leveraging Data to Improve Public Health Outcomes in New York City."
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -388,8 +474,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-21T17:53:54.575138",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-21T17:53:54.575138",
       "current_status": "active",
       "original_event_details_if_rescheduled": {
@@ -435,8 +521,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-11-26T17:56:40.210039",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-11-26T17:56:40.210039",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -474,8 +560,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-11-26T17:56:40.210039",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-11-26T17:56:40.210039",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -513,8 +599,8 @@
         "SyntheticMeetingTopic": "Oversight - The Status of Microgrants for Survivors of Domestic and Gender Based Violence and Culturally Specific Gender Based Violence Initiatives."
       },
       "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-19T14:07:39.841493",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -552,8 +638,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -591,8 +677,8 @@
         "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
       },
       "first_seen_timestamp": "2026-12-23T15:46:41.234790",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
       "current_status": "active",
       "original_event_details_if_rescheduled": {
@@ -638,8 +724,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -677,8 +763,8 @@
         "SyntheticMeetingTopic": "Oversight - Macaulay Honors College at 25."
       },
       "first_seen_timestamp": "2026-12-16T18:55:54.362446",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-16T18:55:54.362446",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -716,8 +802,8 @@
         "SyntheticMeetingTopic": "Oversight \u2013 Project Open Arms."
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -755,8 +841,8 @@
         "SyntheticMeetingTopic": "Oversight \u2013 Project Open Arms."
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -794,8 +880,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": {
@@ -841,8 +927,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": {
@@ -888,8 +974,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -927,8 +1013,8 @@
         "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -966,8 +1052,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -1005,8 +1091,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -1044,8 +1130,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -1083,8 +1169,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -1122,8 +1208,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -1161,8 +1247,8 @@
         "SyntheticMeetingTopic": "See Land Use Calendar"
       },
       "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -1200,8 +1286,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -1239,8 +1325,8 @@
         "SyntheticMeetingTopic": "Agenda - 1:30 p.m."
       },
       "first_seen_timestamp": "2026-11-12T16:24:31.723882",
-      "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-      "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+      "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+      "last_processed_timestamp": "2026-12-30T16:56:04.075042",
       "last_significant_change_timestamp": "2026-11-12T16:24:31.723882",
       "current_status": "active",
       "original_event_details_if_rescheduled": null,
@@ -1251,8 +1337,185 @@
       "user_facing_tags": []
     }
   ],
-  "updates_since_last_run": [],
+  "updates_since_last_run": [
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-30T16:56:04.075042",
+      "data": {
+        "event_data": {
+          "EventId": 22946,
+          "EventGuid": "BD9E5327-B989-4B0E-9405-BCE1ACC419BE",
+          "EventLastModifiedUtc": "2026-12-30T16:34:02.84",
+          "EventRowVersion": "AAAAAOhl8HU=",
+          "EventBodyId": 4,
+          "EventBodyName": "Committee on Civil Service and Labor",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 2",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22946_A_Committee_on_Civil_Service_and_Labor_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-30T16:34:02.76",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Disabilities.",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22946&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - The 55-a program and Workers with Disabilities in the City Workforce."
+        },
+        "first_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
+        "last_significant_change_timestamp": "2026-12-30T16:56:04.075042",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-30T16:56:04.075042"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-30T16:56:04.075042",
+      "data": {
+        "event_data": {
+          "EventId": 22947,
+          "EventGuid": "5D749FCF-7DA1-4210-854F-BDDB67D2C815",
+          "EventLastModifiedUtc": "2026-12-30T16:34:48.43",
+          "EventRowVersion": "AAAAAOhl8JY=",
+          "EventBodyId": 5312,
+          "EventBodyName": "Committee on Disabilities",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 2",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22947_A_Committee_on_Disabilities_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-30T16:34:48.337",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Civil Service and Labor",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22947&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - The 55-a program and Workers with Disabilities in the City Workforce."
+        },
+        "first_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
+        "last_significant_change_timestamp": "2026-12-30T16:56:04.075042",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-30T16:56:04.075042"
+      }
+    }
+  ],
   "updates_last_7_days": [
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-30T16:56:04.075042",
+      "data": {
+        "event_data": {
+          "EventId": 22946,
+          "EventGuid": "BD9E5327-B989-4B0E-9405-BCE1ACC419BE",
+          "EventLastModifiedUtc": "2026-12-30T16:34:02.84",
+          "EventRowVersion": "AAAAAOhl8HU=",
+          "EventBodyId": 4,
+          "EventBodyName": "Committee on Civil Service and Labor",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 2",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22946_A_Committee_on_Civil_Service_and_Labor_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-30T16:34:02.76",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Disabilities.",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22946&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - The 55-a program and Workers with Disabilities in the City Workforce."
+        },
+        "first_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
+        "last_significant_change_timestamp": "2026-12-30T16:56:04.075042",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-30T16:56:04.075042"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-30T16:56:04.075042",
+      "data": {
+        "event_data": {
+          "EventId": 22947,
+          "EventGuid": "5D749FCF-7DA1-4210-854F-BDDB67D2C815",
+          "EventLastModifiedUtc": "2026-12-30T16:34:48.43",
+          "EventRowVersion": "AAAAAOhl8JY=",
+          "EventBodyId": 5312,
+          "EventBodyName": "Committee on Disabilities",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 2",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22947_A_Committee_on_Disabilities_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-30T16:34:48.337",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Civil Service and Labor",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22947&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - The 55-a program and Workers with Disabilities in the City Workforce."
+        },
+        "first_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
+        "last_significant_change_timestamp": "2026-12-30T16:56:04.075042",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-30T16:56:04.075042"
+      }
+    },
     {
       "type": "new",
       "alert_timestamp": "2026-12-24T15:42:33.243078",
@@ -1284,8 +1547,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1326,8 +1589,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1368,8 +1631,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1410,8 +1673,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1452,8 +1715,8 @@
           "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
         },
         "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -1494,8 +1757,8 @@
           "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1536,8 +1799,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1578,8 +1841,8 @@
           "SyntheticMeetingTopic": "Oversight - Leveraging Data to Improve Public Health Outcomes in New York City."
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1620,8 +1883,8 @@
           "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1662,8 +1925,8 @@
           "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1704,8 +1967,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -1752,8 +2015,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -1767,108 +2030,100 @@
         "processing_tags": [],
         "last_alert_type": "deferred",
         "last_alert_timestamp": "2026-12-24T15:42:33.243078"
-      }
-    },
-    {
-      "type": "new",
-      "alert_timestamp": "2026-12-23T15:46:41.234790",
-      "data": {
-        "event_data": {
-          "EventId": 22954,
-          "EventGuid": "CC0033A5-083F-40D8-B331-4CF2CF15626D",
-          "EventLastModifiedUtc": "2026-12-22T17:08:44.79",
-          "EventRowVersion": "AAAAAOhlFcg=",
-          "EventBodyId": 5313,
-          "EventBodyName": "Subcommittee on Early Childhood Education",
-          "EventDate": "2027-01-27T00:00:00",
-          "EventTime": "10:00 AM",
-          "EventVideoStatus": "Public",
-          "EventAgendaStatusId": 2,
-          "EventAgendaStatusName": "Final",
-          "EventMinutesStatusId": 1,
-          "EventMinutesStatusName": "Draft",
-          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22954_A_Subcommittee_on_Early_Childhood_Education_27-01-27_Committee_Agenda.pdf",
-          "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-12-22T17:08:44.693",
-          "EventMinutesLastPublishedUTC": null,
-          "EventComment": null,
-          "EventVideoPath": null,
-          "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22954&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-          "EventItems": [],
-          "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
-        },
-        "first_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
-        "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
-        "current_status": "active",
-        "original_event_details_if_rescheduled": {
-          "original_event_id": "22907",
-          "original_date": "2027-01-14T00:00:00",
-          "original_time": "1:00 PM",
-          "original_status_when_deferred": "Deferred",
-          "match_timestamp": "2026-12-23T15:46:41.234790"
-        },
-        "rescheduled_event_details_if_deferred": null,
-        "processing_tags": [],
-        "last_alert_type": "new",
-        "last_alert_timestamp": "2026-12-23T15:46:41.234790"
-      }
-    },
-    {
-      "type": "deferred",
-      "alert_timestamp": "2026-12-23T15:46:41.234790",
-      "data": {
-        "event_data": {
-          "EventId": 22907,
-          "EventGuid": "510692FB-3D1C-4FAA-9DF6-BA6A2F06CA32",
-          "EventLastModifiedUtc": "2026-12-22T16:57:38.503",
-          "EventRowVersion": "AAAAAOhlM7w=",
-          "EventBodyId": 5313,
-          "EventBodyName": "Subcommittee on Early Childhood Education",
-          "EventDate": "2027-01-14T00:00:00",
-          "EventTime": "1:00 PM",
-          "EventVideoStatus": "Public",
-          "EventAgendaStatusId": 4,
-          "EventAgendaStatusName": "Deferred",
-          "EventMinutesStatusId": 4,
-          "EventMinutesStatusName": "Deferred",
-          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 1",
-          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22907_A_Subcommittee_on_Early_Childhood_Education_27-01-14_Committee_Agenda.pdf",
-          "EventMinutesFile": null,
-          "EventAgendaLastPublishedUTC": "2026-12-22T16:57:38.38",
-          "EventMinutesLastPublishedUTC": null,
-          "EventComment": null,
-          "EventVideoPath": null,
-          "EventMedia": null,
-          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22907&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
-          "EventItems": [],
-          "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
-        },
-        "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
-        "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
-        "current_status": "deferred_rescheduled_internal",
-        "original_event_details_if_rescheduled": null,
-        "rescheduled_event_details_if_deferred": {
-          "matched_event_id": "22954",
-          "new_date": "2027-01-27T00:00:00",
-          "new_time": "10:00 AM",
-          "new_location": "250 Broadway - 8th Floor - Hearing Room 1",
-          "match_timestamp": "2026-12-23T15:46:41.234790"
-        },
-        "processing_tags": [],
-        "last_alert_type": "deferred",
-        "last_alert_timestamp": "2026-12-23T15:46:41.234790"
       }
     }
   ],
   "updates_last_30_days": [
     {
       "type": "new",
+      "alert_timestamp": "2026-12-30T16:56:04.075042",
+      "data": {
+        "event_data": {
+          "EventId": 22946,
+          "EventGuid": "BD9E5327-B989-4B0E-9405-BCE1ACC419BE",
+          "EventLastModifiedUtc": "2026-12-30T16:34:02.84",
+          "EventRowVersion": "AAAAAOhl8HU=",
+          "EventBodyId": 4,
+          "EventBodyName": "Committee on Civil Service and Labor",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 2",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22946_A_Committee_on_Civil_Service_and_Labor_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-30T16:34:02.76",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Disabilities.",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22946&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - The 55-a program and Workers with Disabilities in the City Workforce."
+        },
+        "first_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
+        "last_significant_change_timestamp": "2026-12-30T16:56:04.075042",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-30T16:56:04.075042"
+      }
+    },
+    {
+      "type": "new",
+      "alert_timestamp": "2026-12-30T16:56:04.075042",
+      "data": {
+        "event_data": {
+          "EventId": 22947,
+          "EventGuid": "5D749FCF-7DA1-4210-854F-BDDB67D2C815",
+          "EventLastModifiedUtc": "2026-12-30T16:34:48.43",
+          "EventRowVersion": "AAAAAOhl8JY=",
+          "EventBodyId": 5312,
+          "EventBodyName": "Committee on Disabilities",
+          "EventDate": "2027-01-14T00:00:00",
+          "EventTime": "1:00 PM",
+          "EventVideoStatus": "Public",
+          "EventAgendaStatusId": 2,
+          "EventAgendaStatusName": "Final",
+          "EventMinutesStatusId": 1,
+          "EventMinutesStatusName": "Draft",
+          "EventLocation": "250 Broadway - 8th Floor - Hearing Room 2",
+          "EventAgendaFile": "https://nyc.legistar1.com/nyc/meetings/2027/1/22947_A_Committee_on_Disabilities_27-01-14_Committee_Agenda.pdf",
+          "EventMinutesFile": null,
+          "EventAgendaLastPublishedUTC": "2026-12-30T16:34:48.337",
+          "EventMinutesLastPublishedUTC": null,
+          "EventComment": "Jointly with the Committee on Civil Service and Labor",
+          "EventVideoPath": null,
+          "EventMedia": null,
+          "EventInSiteURL": "https://nyc.legistar.com/MeetingDetail.aspx?LEGID=22947&GID=61&G=2FD004F1-D85B-4588-A648-0A736C77D6E3",
+          "EventItems": [],
+          "SyntheticMeetingTopic": "Oversight - The 55-a program and Workers with Disabilities in the City Workforce."
+        },
+        "first_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
+        "last_significant_change_timestamp": "2026-12-30T16:56:04.075042",
+        "current_status": "active",
+        "original_event_details_if_rescheduled": null,
+        "rescheduled_event_details_if_deferred": null,
+        "processing_tags": [
+          "newly_added"
+        ],
+        "last_alert_type": "new",
+        "last_alert_timestamp": "2026-12-30T16:56:04.075042"
+      }
+    },
+    {
+      "type": "new",
       "alert_timestamp": "2026-12-24T15:42:33.243078",
       "data": {
         "event_data": {
@@ -1898,8 +2153,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1940,8 +2195,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -1982,8 +2237,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2024,8 +2279,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2066,8 +2321,8 @@
           "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
         },
         "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -2108,8 +2363,8 @@
           "SyntheticMeetingTopic": "Oversight - Update on DCLA\u2019s Cultural Development Fund Awards Process."
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2150,8 +2405,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2192,8 +2447,8 @@
           "SyntheticMeetingTopic": "Oversight - Leveraging Data to Improve Public Health Outcomes in New York City."
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2234,8 +2489,8 @@
           "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2276,8 +2531,8 @@
           "SyntheticMeetingTopic": "Oversight - Keeping Families Together: Mixed Status Families at NYCHA."
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2318,8 +2573,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-24T15:42:33.243078",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -2366,8 +2621,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-24T15:42:33.243078",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -2414,8 +2669,8 @@
           "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
         },
         "first_seen_timestamp": "2026-12-23T15:46:41.234790",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -2462,8 +2717,8 @@
           "SyntheticMeetingTopic": "Oversight - Developing the Next Child Care Request for Proposal."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-23T15:46:41.234790",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -2510,8 +2765,8 @@
           "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
         },
         "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2552,8 +2807,8 @@
           "SyntheticMeetingTopic": "Oversight - Subway Safety in New York City."
         },
         "first_seen_timestamp": "2026-12-22T15:51:34.826925",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-22T15:51:34.826925",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2594,8 +2849,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-21T17:53:54.575138",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-21T17:53:54.575138",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -2642,8 +2897,8 @@
           "SyntheticMeetingTopic": "Oversight - The Status of Microgrants for Survivors of Domestic and Gender Based Violence and Culturally Specific Gender Based Violence Initiatives."
         },
         "first_seen_timestamp": "2026-12-19T14:07:39.841493",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-19T14:07:39.841493",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2684,8 +2939,8 @@
           "SyntheticMeetingTopic": "Roll Call"
         },
         "first_seen_timestamp": "2026-12-18T14:59:45.190993",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-18T14:59:45.190993",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2726,8 +2981,8 @@
           "SyntheticMeetingTopic": "Oversight - Macaulay Honors College at 25."
         },
         "first_seen_timestamp": "2026-12-16T18:55:54.362446",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-16T18:55:54.362446",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2768,8 +3023,8 @@
           "SyntheticMeetingTopic": "Ligia M. Guallpa, New York City Taxi and Limousine Commission."
         },
         "first_seen_timestamp": "2026-12-16T03:43:11.618305",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-16T03:43:11.618305",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2810,8 +3065,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2852,8 +3107,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -2900,8 +3155,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": {
@@ -2948,8 +3203,8 @@
           "SyntheticMeetingTopic": "Oversight \u2013 Project Open Arms."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -2990,8 +3245,8 @@
           "SyntheticMeetingTopic": "Oversight \u2013 Project Open Arms."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3032,8 +3287,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -3080,8 +3335,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-21T17:53:54.575138",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -3128,8 +3383,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3170,8 +3425,8 @@
           "SyntheticMeetingTopic": "The naming of 87 thoroughfares and public places."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3212,8 +3467,8 @@
           "SyntheticMeetingTopic": "Ratify the Convention on the Rights of Persons with Disabilities and to sign and ratify its Optional Protocol, in recognition of the Convention\u2019s 20th anniversary."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3254,8 +3509,8 @@
           "SyntheticMeetingTopic": "Evictions of older adult tenants."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3296,8 +3551,8 @@
           "SyntheticMeetingTopic": "Requiring the licensing of last-mile facility operators."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3338,8 +3593,8 @@
           "SyntheticMeetingTopic": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3380,8 +3635,8 @@
           "SyntheticMeetingTopic": "Designate Kwanzaa as a public holiday in New York."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3422,8 +3677,8 @@
           "SyntheticMeetingTopic": "Cleaning and disinfection requirements for cooling towers."
         },
         "first_seen_timestamp": "2026-12-14T22:28:30.034288",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3464,8 +3719,8 @@
           "SyntheticMeetingTopic": "Oversight - Citywide Racial Equity Planning."
         },
         "first_seen_timestamp": "2026-11-17T17:09:32.539727",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -3506,8 +3761,8 @@
           "SyntheticMeetingTopic": "Oversight - Examining NYC\u2019s Cultural Diplomacy Efforts."
         },
         "first_seen_timestamp": "2026-11-05T15:52:39.404211",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -3548,8 +3803,8 @@
           "SyntheticMeetingTopic": "Oversight - The Use of Artificial Intelligence in Public Health and Healthcare."
         },
         "first_seen_timestamp": "2026-12-05T16:39:21.906726",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-05T16:39:21.906726",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3590,8 +3845,8 @@
           "SyntheticMeetingTopic": "See Land Use Calendar"
         },
         "first_seen_timestamp": "2026-11-02T17:30:30.024330",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-14T22:28:30.034288",
         "current_status": "deferred_rescheduled_internal",
         "original_event_details_if_rescheduled": null,
@@ -3638,8 +3893,8 @@
           "SyntheticMeetingTopic": "Roll Call"
         },
         "first_seen_timestamp": "2026-12-04T16:29:49.168819",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-04T16:29:49.168819",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3680,8 +3935,8 @@
           "SyntheticMeetingTopic": "Records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities."
         },
         "first_seen_timestamp": "2026-12-03T09:32:38.625483",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-03T09:32:38.625483",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3722,8 +3977,8 @@
           "SyntheticMeetingTopic": "Records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities."
         },
         "first_seen_timestamp": "2026-11-20T16:28:15.233601",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-03T09:32:38.625483",
         "current_status": "deferred_pending_match",
         "original_event_details_if_rescheduled": null,
@@ -3764,8 +4019,8 @@
           "SyntheticMeetingTopic": "AGENDA TO BE ANNOUNCED"
         },
         "first_seen_timestamp": "2026-12-02T05:06:53.921638",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3806,8 +4061,8 @@
           "SyntheticMeetingTopic": "Oversight - Closing Rikers."
         },
         "first_seen_timestamp": "2026-12-02T05:06:53.921638",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3848,8 +4103,8 @@
           "SyntheticMeetingTopic": "Adding a 311 complaint category for dog runs."
         },
         "first_seen_timestamp": "2026-12-02T05:06:53.921638",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3890,8 +4145,8 @@
           "SyntheticMeetingTopic": "Establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters."
         },
         "first_seen_timestamp": "2026-12-02T05:06:53.921638",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-12-02T05:06:53.921638",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3932,8 +4187,8 @@
           "SyntheticMeetingTopic": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist."
         },
         "first_seen_timestamp": "2026-11-30T20:35:43.692066",
-        "last_seen_timestamp": "2026-12-29T16:31:10.424234",
-        "last_processed_timestamp": "2026-12-29T16:31:10.424234",
+        "last_seen_timestamp": "2026-12-30T16:56:04.075042",
+        "last_processed_timestamp": "2026-12-30T16:56:04.075042",
         "last_significant_change_timestamp": "2026-11-30T20:35:43.692066",
         "current_status": "active",
         "original_event_details_if_rescheduled": null,
@@ -3945,7 +4200,7 @@
     }
   ],
   "cancellation_notices": [],
-  "source_newly_added_ids_count": 0,
+  "source_newly_added_ids_count": 2,
   "source_newly_deferred_ids_count": 0,
   "source_newly_rescheduled_pairs_count": 0,
   "source_newly_cancelled_ids_count": 0
